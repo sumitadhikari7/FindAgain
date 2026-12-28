@@ -1,6 +1,14 @@
 {
     admin off
     email {$FINDAGAIN_ACME_EMAIL}
+    log default {
+        format filter {
+            wrap json
+            fields {
+                request delete
+            }
+        }
+    }
     servers {
         timeouts {
             read_header 5s
