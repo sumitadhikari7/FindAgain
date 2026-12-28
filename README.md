@@ -139,3 +139,7 @@ Source verification is conservative and can reject a correct answer when the evi
 ## What comes next
 
 Evaluate against a CSV of about 50 queries and deploy a demo with nonsensitive files.
+
+## Private deployment
+
+See the [deployment guide](docs/deployment.md) for serving the production build, persistent storage, and access controls.
