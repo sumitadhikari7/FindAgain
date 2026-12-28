@@ -5,11 +5,14 @@ from dataclasses import dataclass
 
 JOINED_IDENTIFIER = re.compile(r"\b[A-Za-z]{3,}[A-Za-z0-9]*\d[A-Za-z0-9]*\b")
 NUMBERED_LABEL = re.compile(r"\b([A-Za-z]{3,})\s+([A-Za-z]\d+[A-Za-z]?)\b")
-NON_LABEL_WORDS = {"and", "for", "the", "with", "without", "about", "which", "what", "compare", "from", "does"}
+NON_LABEL_WORDS = {
+    "about", "and", "between", "compare", "comparing", "does", "for", "from", "how",
+    "the", "than", "what", "when", "where", "which", "with", "without",
+}
 
 
 def resolve_identifiers(connection: sqlite3.Connection, question: str) -> tuple[str, set[str]]:
-    """Resolve a joined identifier only when its spaced form is unambiguous in the index."""
+    """Keep explicit model qualifiers and split joined forms only with index evidence."""
     def indexed(phrase: str) -> bool:
         return connection.execute("SELECT 1 FROM text_search WHERE text_search MATCH ? LIMIT 1",
                                   (f'"{phrase}"',)).fetchone() is not None
@@ -36,7 +39,7 @@ def resolve_identifiers(connection: sqlite3.Connection, question: str) -> tuple[
     resolved = JOINED_IDENTIFIER.sub(split, question)
     for match in NUMBERED_LABEL.finditer(resolved):
         phrase = " ".join(match.groups())
-        if match[1].casefold() not in NON_LABEL_WORDS and indexed(phrase):
+        if match[1].casefold() not in NON_LABEL_WORDS:
             subjects.add(phrase.casefold())
     return resolved, subjects
 

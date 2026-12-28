@@ -50,6 +50,18 @@ class AnswerTests(unittest.TestCase):
             for token in ("compressorx8", "atlasq2", "RouterZ3"):
                 self.assertEqual(resolve_identifiers(c, token), (token, set()))
 
+    def test_unknown_explicit_identifier_cannot_answer_from_neighboring_model(self):
+        question = "How often should filters be inspected for Compressor X9?"
+        with closing(sqlite3.connect(":memory:")) as c:
+            initialize_database(c)
+            _, subjects = resolve_identifiers(c, question)
+            self.assertEqual(subjects, {"compressor x9"})
+            self.assertEqual(resolve_identifiers(c, "compare X7 and X9")[1], set())
+
+        candidates = [hit(1, "Compressor X7 requires a filter inspection every 28 days.")]
+        with patch("findagain.answer.ask_ollama", side_effect=AssertionError("wrong model scope")):
+            self.assertIsNone(generate_answer(question, candidates, subjects).text)
+
     def test_claim_citations_only_link_to_supplied_sources(self):
         hits = [hit(1, "North route: 12 km."), hit(2, "South route: 18 km."), hit(3, "Cafe closes at noon.")]
         draft = AnswerDraft(claims=[
