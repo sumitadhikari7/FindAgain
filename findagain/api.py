@@ -78,9 +78,21 @@ app = FastAPI(title="FindAgain", lifespan=lifespan)
 app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1"])
 
 
+def open_catalog(request: Request) -> sqlite3.Connection:
+    database = request.app.state.database
+    if getattr(request.app.state, "read_only", False):
+        return sqlite3.connect(database.as_uri() + "?mode=ro", uri=True)
+    return sqlite3.connect(database)
+
+
+@app.get("/api/config")
+def browser_config(request: Request) -> dict[str, bool]:
+    return {"read_only": getattr(request.app.state, "read_only", False)}
+
+
 @app.get("/api/files")
 def list_files(request: Request, response: Response) -> list[IndexedFile]:
-    with closing(sqlite3.connect(request.app.state.database)) as connection:
+    with closing(open_catalog(request)) as connection:
         rows = connection.execute("SELECT id, name, kind, source_path FROM files ORDER BY name COLLATE NOCASE, id")
         files = [IndexedFile(id, name, kind, uploaded_path(request.app.state.database, path))
                  for id, name, kind, path in rows]
@@ -185,7 +197,7 @@ def delete_upload(request: Request, file_id: FileId,
 
 
 def find_original(request: Request, file_id: int) -> tuple[Path, str, str]:
-    with closing(sqlite3.connect(request.app.state.database)) as connection:
+    with closing(open_catalog(request)) as connection:
         row = connection.execute("SELECT source_path, name FROM files WHERE id = ?", (file_id,)).fetchone()
     if row is None:
         raise HTTPException(status_code=404, detail="File not found in the collection.")
@@ -245,7 +257,7 @@ def search(
         raise HTTPException(status_code=422, detail="Enter at least one search word.")
 
     try:
-        with closing(sqlite3.connect(request.app.state.database)) as connection:
+        with closing(open_catalog(request)) as connection:
             q, _ = resolve_identifiers(connection, q)
             if mode == "hybrid":
                 from .hybrid import hybrid_search
@@ -282,7 +294,7 @@ def answer(
         raise HTTPException(status_code=422, detail="Enter a question about your files.")
 
     try:
-        with closing(sqlite3.connect(request.app.state.database)) as connection:
+        with closing(open_catalog(request)) as connection:
             q, subjects = resolve_identifiers(connection, q)
             labeled = find_labeled_evidence(connection, q, subjects)
             hits = [] if labeled else retrieve_evidence(connection, q)
