@@ -27,9 +27,10 @@ SAMPLE = {"q01-2", "q03-2", "q07-2", "q14-2", "q19-2", "x01", "x03", "x07", "x08
 def ollama_rss(stop, peaks):
     while not stop.is_set():
         rows = subprocess.check_output(["ps", "-eo", "comm=,rss="], text=True)
-        current = sum(int(rss) for name, rss in (row.split() for row in rows.splitlines())
-                      if name in {"ollama", "ollama_llama_server"})
-        peaks.append(current / 1024)
+        processes = [int(rss) for name, rss in (row.rsplit(maxsplit=1) for row in rows.splitlines())
+                     if name in {"ollama", "ollama_llama_server"}]
+        if processes:
+            peaks.append(sum(processes) / 1024)
         stop.wait(0.25)
 
 
