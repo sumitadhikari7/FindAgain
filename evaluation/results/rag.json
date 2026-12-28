@@ -1,0 +1,814 @@
+{
+  "verifier": {
+    "supported": 9,
+    "unsupported": 11,
+    "rates": {
+      "nli": {
+        "incorrect_acceptance": 0.0,
+        "correct_rejection": 0.1111111111111111
+      },
+      "checked": {
+        "incorrect_acceptance": 0.0,
+        "correct_rejection": 0.1111111111111111
+      }
+    },
+    "cases": [
+      {
+        "id": "v01",
+        "expected": true,
+        "nli": true,
+        "checked": true
+      },
+      {
+        "id": "v02",
+        "expected": false,
+        "nli": false,
+        "checked": false
+      },
+      {
+        "id": "v03",
+        "expected": false,
+        "nli": false,
+        "checked": false
+      },
+      {
+        "id": "v04",
+        "expected": true,
+        "nli": true,
+        "checked": true
+      },
+      {
+        "id": "v05",
+        "expected": false,
+        "nli": false,
+        "checked": false
+      },
+      {
+        "id": "v06",
+        "expected": false,
+        "nli": false,
+        "checked": false
+      },
+      {
+        "id": "v07",
+        "expected": true,
+        "nli": true,
+        "checked": true
+      },
+      {
+        "id": "v08",
+        "expected": false,
+        "nli": false,
+        "checked": false
+      },
+      {
+        "id": "v09",
+        "expected": true,
+        "nli": true,
+        "checked": true
+      },
+      {
+        "id": "v10",
+        "expected": false,
+        "nli": false,
+        "checked": false
+      },
+      {
+        "id": "v11",
+        "expected": true,
+        "nli": true,
+        "checked": true
+      },
+      {
+        "id": "v12",
+        "expected": false,
+        "nli": false,
+        "checked": false
+      },
+      {
+        "id": "v13",
+        "expected": true,
+        "nli": true,
+        "checked": true
+      },
+      {
+        "id": "v14",
+        "expected": false,
+        "nli": false,
+        "checked": false
+      },
+      {
+        "id": "v15",
+        "expected": true,
+        "nli": true,
+        "checked": true
+      },
+      {
+        "id": "v16",
+        "expected": false,
+        "nli": false,
+        "checked": false
+      },
+      {
+        "id": "v17",
+        "expected": true,
+        "nli": true,
+        "checked": true
+      },
+      {
+        "id": "v18",
+        "expected": false,
+        "nli": false,
+        "checked": false
+      },
+      {
+        "id": "v19",
+        "expected": true,
+        "nli": false,
+        "checked": false
+      },
+      {
+        "id": "v20",
+        "expected": false,
+        "nli": false,
+        "checked": false
+      }
+    ]
+  },
+  "models": {
+    "qwen2.5:0.5b": [
+      {
+        "id": "q01-2",
+        "output": {
+          "text": "The maintenance hall closes at 13:15 UTC on Saturdays.",
+          "sources": [
+            {
+              "file_id": 1,
+              "name": "harbor-handbook.pdf",
+              "page_number": 1,
+              "quote": "The maintenance hall closes at 13:15 UTC on Saturdays."
+            }
+          ],
+          "points": [],
+          "source_refs": [
+            [
+              1
+            ]
+          ],
+          "extractive": true
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "The maintenance hall closes at 13:15 UTC on Saturdays.",
+              "source_ids": [
+                1
+              ]
+            },
+            {
+              "text": "Compressor X7 requires a filter inspection every 28 days.",
+              "source_ids": [
+                2
+              ]
+            }
+          ]
+        },
+        "generation_ms": 6154.1,
+        "answer_ms": 6339.9,
+        "ollama_sampled_rss_mib": 982.5,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "q03-2",
+        "output": {
+          "text": "The Compressor X7 filter inspection frequency is every 28 days.",
+          "sources": [
+            {
+              "file_id": 1,
+              "name": "harbor-handbook.pdf",
+              "page_number": 2,
+              "quote": "Equipment Maintenance\nCompressor X7 requires a filter inspection every 28 days.\nThe inspection log is stored in cabinet M4. Spare filters are stocked in bay Cedar."
+            }
+          ],
+          "points": [],
+          "source_refs": [
+            [
+              1
+            ]
+          ],
+          "extractive": false
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "The Compressor X7 filter inspection frequency is every 28 days.",
+              "source_ids": [
+                1
+              ]
+            }
+          ]
+        },
+        "generation_ms": 4626.3,
+        "answer_ms": 4728.3,
+        "ollama_sampled_rss_mib": 940.8,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "q07-2",
+        "output": {
+          "text": "The field survey starts on 2031-05-12.",
+          "sources": [
+            {
+              "file_id": 2,
+              "name": "river-project.pdf",
+              "page_number": 1,
+              "quote": "The field survey starts on 2031-05-12."
+            }
+          ],
+          "points": [],
+          "source_refs": [
+            [
+              1
+            ]
+          ],
+          "extractive": true
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "When does the River Project field survey start?",
+              "source_ids": [
+                1
+              ]
+            },
+            {
+              "text": "The draft is due on 2031-06-03.",
+              "source_ids": [
+                2
+              ]
+            },
+            {
+              "text": "Sampling station Alder is 18 metres upstream of the footbridge.",
+              "source_ids": [
+                3
+              ]
+            }
+          ]
+        },
+        "generation_ms": 7967.0,
+        "answer_ms": 8361.8,
+        "ollama_sampled_rss_mib": 997.4,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "q14-2",
+        "output": {
+          "text": "Printed incident reports are kept for 19 days before shredding.",
+          "sources": [
+            {
+              "file_id": 3,
+              "name": "records-policy.txt",
+              "page_number": null,
+              "quote": "Printed incident reports are kept for 19 days before shredding. Digital incident reports are kept for 73 days before deletion. The records custodian is the Documentation Team."
+            }
+          ],
+          "points": [
+            "Digital incident reports are kept for 73 days before deletion."
+          ],
+          "source_refs": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "extractive": false
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "Printed incident reports are kept for 19 days before shredding.",
+              "source_ids": [
+                1
+              ]
+            },
+            {
+              "text": "Digital incident reports are kept for 73 days before deletion.",
+              "source_ids": [
+                1
+              ]
+            }
+          ]
+        },
+        "generation_ms": 6200.9,
+        "answer_ms": 6232.6,
+        "ollama_sampled_rss_mib": 936.5,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "q19-2",
+        "output": {
+          "text": "The last shuttle leaves at 21:10 UTC",
+          "sources": [
+            {
+              "file_id": 5,
+              "name": "transit-poster.png",
+              "page_number": null,
+              "quote": "SHUTTLE NOTICE\nThe evening shuttle departs from Gate Seven.\nThe last departure is at 21:10 UTC.\nThe temporary route is called Mango Loop."
+            }
+          ],
+          "points": [],
+          "source_refs": [
+            [
+              1
+            ]
+          ],
+          "extractive": false
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "The last shuttle leaves at 21:10 UTC",
+              "source_ids": [
+                1
+              ]
+            }
+          ]
+        },
+        "generation_ms": 5588.6,
+        "answer_ms": 5708.3,
+        "ollama_sampled_rss_mib": 932.5,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "x01",
+        "output": {
+          "text": null,
+          "sources": [],
+          "points": [],
+          "source_refs": [],
+          "extractive": false
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "Saturday hall access ends at 13:15 UTC on Saturdays.",
+              "source_ids": [
+                1
+              ]
+            },
+            {
+              "text": "The alternate assembly point is the North Courtyard.",
+              "source_ids": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        "generation_ms": 9158.7,
+        "answer_ms": 9779.0,
+        "ollama_sampled_rss_mib": 1000.8,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "x03",
+        "output": {
+          "text": "Printed incident reports are kept for 19 days before shredding.",
+          "sources": [
+            {
+              "file_id": 3,
+              "name": "records-policy.txt",
+              "page_number": null,
+              "quote": "Printed incident reports are kept for 19 days before shredding. Digital incident reports are kept for 73 days before deletion. The records custodian is the Documentation Team."
+            },
+            {
+              "file_id": 1,
+              "name": "harbor-handbook.pdf",
+              "page_number": 2,
+              "quote": "Equipment Maintenance\nCompressor X7 requires a filter inspection every 28 days.\nThe inspection log is stored in cabinet M4. Spare filters are stocked in bay Cedar."
+            }
+          ],
+          "points": [
+            "Digital incident reports are kept for 73 days before deletion.",
+            "Equipment Maintenance Compressor X7 requires a filter inspection every 28 days."
+          ],
+          "source_refs": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ],
+          "extractive": false
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "Printed incident reports are kept for 19 days before shredding.",
+              "source_ids": [
+                1
+              ]
+            },
+            {
+              "text": "Digital incident reports are kept for 73 days before deletion.",
+              "source_ids": [
+                2
+              ]
+            },
+            {
+              "text": "The records custodian is the Documentation Team.",
+              "source_ids": [
+                1
+              ]
+            },
+            {
+              "text": "Equipment Maintenance\nCompressor X7 requires a filter inspection every 28 days.",
+              "source_ids": [
+                3
+              ]
+            },
+            {
+              "text": "The inspection log is stored in cabinet M4.",
+              "source_ids": [
+                3
+              ]
+            },
+            {
+              "text": "Spare filters are stocked in bay Cedar.",
+              "source_ids": [
+                3
+              ]
+            }
+          ]
+        },
+        "generation_ms": 13436.9,
+        "answer_ms": 13517.8,
+        "ollama_sampled_rss_mib": 1062.8,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "x07",
+        "output": {
+          "text": null,
+          "sources": [],
+          "points": [],
+          "source_refs": [],
+          "extractive": false
+        },
+        "draft": null,
+        "generation_ms": null,
+        "answer_ms": 18.2,
+        "ollama_sampled_rss_mib": 287.5,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "x08",
+        "output": {
+          "text": null,
+          "sources": [],
+          "points": [],
+          "source_refs": [],
+          "extractive": false
+        },
+        "draft": null,
+        "generation_ms": null,
+        "answer_ms": 16.5,
+        "ollama_sampled_rss_mib": 287.5,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "x11",
+        "output": {
+          "text": null,
+          "sources": [],
+          "points": [],
+          "source_refs": [],
+          "extractive": false
+        },
+        "draft": null,
+        "generation_ms": null,
+        "answer_ms": 16.8,
+        "ollama_sampled_rss_mib": 287.5,
+        "python_process_peak_rss_mib": 805.6
+      }
+    ],
+    "qwen2.5:1.5b": [
+      {
+        "id": "q01-2",
+        "output": {
+          "text": "The maintenance hall closes at 13:15 UTC on Saturdays.",
+          "sources": [
+            {
+              "file_id": 1,
+              "name": "harbor-handbook.pdf",
+              "page_number": 1,
+              "quote": "The maintenance hall closes at 13:15 UTC on Saturdays."
+            }
+          ],
+          "points": [],
+          "source_refs": [
+            [
+              1
+            ]
+          ],
+          "extractive": true
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "The maintenance hall closes at 13:15 UTC on Saturdays.",
+              "source_ids": [
+                1
+              ]
+            }
+          ]
+        },
+        "generation_ms": 11810.6,
+        "answer_ms": 12248.7,
+        "ollama_sampled_rss_mib": 1535.7,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "q03-2",
+        "output": {
+          "text": "The Compressor X7 filter is inspected every 28 days.",
+          "sources": [
+            {
+              "file_id": 1,
+              "name": "harbor-handbook.pdf",
+              "page_number": 2,
+              "quote": "Equipment Maintenance\nCompressor X7 requires a filter inspection every 28 days.\nThe inspection log is stored in cabinet M4. Spare filters are stocked in bay Cedar."
+            }
+          ],
+          "points": [],
+          "source_refs": [
+            [
+              1
+            ]
+          ],
+          "extractive": false
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "The Compressor X7 filter is inspected every 28 days.",
+              "source_ids": [
+                1
+              ]
+            }
+          ]
+        },
+        "generation_ms": 10324.7,
+        "answer_ms": 10444.5,
+        "ollama_sampled_rss_mib": 1555.4,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "q07-2",
+        "output": {
+          "text": "The field survey starts on 2031-05-12.",
+          "sources": [
+            {
+              "file_id": 2,
+              "name": "river-project.pdf",
+              "page_number": 1,
+              "quote": "The field survey starts on 2031-05-12."
+            }
+          ],
+          "points": [],
+          "source_refs": [
+            [
+              1
+            ]
+          ],
+          "extractive": true
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "The field survey for River Project starts on 2031-05-12.",
+              "source_ids": [
+                1
+              ]
+            },
+            {
+              "text": "Each water sample must contain 250 millilitres.",
+              "source_ids": [
+                2
+              ]
+            }
+          ]
+        },
+        "generation_ms": 15303.2,
+        "answer_ms": 15655.0,
+        "ollama_sampled_rss_mib": 1653.7,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "q14-2",
+        "output": {
+          "text": "Printed incident reports are kept for 19 days before shredding.",
+          "sources": [
+            {
+              "file_id": 3,
+              "name": "records-policy.txt",
+              "page_number": null,
+              "quote": "Printed incident reports are kept for 19 days before shredding."
+            }
+          ],
+          "points": [],
+          "source_refs": [
+            [
+              1
+            ]
+          ],
+          "extractive": true
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "Printed incident reports are retained for 19 days.",
+              "source_ids": [
+                1
+              ]
+            },
+            {
+              "text": "Digital incident reports are retained for 73 days.",
+              "source_ids": [
+                1
+              ]
+            }
+          ]
+        },
+        "generation_ms": 11576.2,
+        "answer_ms": 11881.9,
+        "ollama_sampled_rss_mib": 1640.7,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "q19-2",
+        "output": {
+          "text": "The last shuttle departs at 21:10 UTC.",
+          "sources": [
+            {
+              "file_id": 5,
+              "name": "transit-poster.png",
+              "page_number": null,
+              "quote": "SHUTTLE NOTICE\nThe evening shuttle departs from Gate Seven.\nThe last departure is at 21:10 UTC.\nThe temporary route is called Mango Loop."
+            }
+          ],
+          "points": [],
+          "source_refs": [
+            [
+              1
+            ]
+          ],
+          "extractive": false
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "The last shuttle departs at 21:10 UTC.",
+              "source_ids": [
+                1
+              ]
+            }
+          ]
+        },
+        "generation_ms": 9804.0,
+        "answer_ms": 9932.9,
+        "ollama_sampled_rss_mib": 1582.0,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "x01",
+        "output": {
+          "text": null,
+          "sources": [],
+          "points": [],
+          "source_refs": [],
+          "extractive": false
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "Saturday maintenance hall access ends at 13:15 UTC.",
+              "source_ids": [
+                1
+              ]
+            },
+            {
+              "text": "The alternate assembly point for the secondary assembly point is the North Courtyard.",
+              "source_ids": [
+                2
+              ]
+            },
+            {
+              "text": "Compressor X7 requires a filter inspection every 28 days and spare filters are stored in bay Cedar.",
+              "source_ids": [
+                3
+              ]
+            }
+          ]
+        },
+        "generation_ms": 20518.3,
+        "answer_ms": 21506.7,
+        "ollama_sampled_rss_mib": 1667.1,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "x03",
+        "output": {
+          "text": "Printed incident reports are kept for 19 days before shredding.",
+          "sources": [
+            {
+              "file_id": 3,
+              "name": "records-policy.txt",
+              "page_number": null,
+              "quote": "Printed incident reports are kept for 19 days before shredding."
+            }
+          ],
+          "points": [],
+          "source_refs": [
+            [
+              1
+            ]
+          ],
+          "extractive": true
+        },
+        "draft": {
+          "claims": [
+            {
+              "text": "Printed incident reports: kept for 19 days, then shredded; equipment checkout period: 11 days.",
+              "source_ids": [
+                1,
+                2
+              ]
+            },
+            {
+              "text": "Equipment maintenance: filter inspection every 28 days, log stored in cabinet M4, spare filters in bay Cedar.",
+              "source_ids": [
+                3
+              ]
+            }
+          ]
+        },
+        "generation_ms": 26017.2,
+        "answer_ms": 27777.0,
+        "ollama_sampled_rss_mib": 1732.1,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "x07",
+        "output": {
+          "text": null,
+          "sources": [],
+          "points": [],
+          "source_refs": [],
+          "extractive": false
+        },
+        "draft": null,
+        "generation_ms": null,
+        "answer_ms": 36.8,
+        "ollama_sampled_rss_mib": 341.4,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "x08",
+        "output": {
+          "text": null,
+          "sources": [],
+          "points": [],
+          "source_refs": [],
+          "extractive": false
+        },
+        "draft": null,
+        "generation_ms": null,
+        "answer_ms": 29.7,
+        "ollama_sampled_rss_mib": 341.4,
+        "python_process_peak_rss_mib": 805.6
+      },
+      {
+        "id": "x11",
+        "output": {
+          "text": null,
+          "sources": [],
+          "points": [],
+          "source_refs": [],
+          "extractive": false
+        },
+        "draft": null,
+        "generation_ms": null,
+        "answer_ms": 28.2,
+        "ollama_sampled_rss_mib": 341.4,
+        "python_process_peak_rss_mib": 805.6
+      }
+    ]
+  }
+}

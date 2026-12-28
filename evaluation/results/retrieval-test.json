@@ -1,0 +1,9097 @@
+{
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "machine": "x86_64",
+  "processor": "",
+  "split": "test",
+  "queries": 84,
+  "answerable": 79,
+  "extraction_and_index_s": 0.542,
+  "cold_model_and_embedding_index_s": 0.54,
+  "first_bm25_ms": 0.58,
+  "first_cached_semantic_ms": 14.16,
+  "reranker_load_s": 0.087,
+  "catalog_bytes": 69632,
+  "methods": {
+    "bm25": {
+      "recall@1": 0.1899,
+      "recall@5": 0.1899,
+      "recall@10": 0.1899,
+      "mrr@10": 0.1899,
+      "ndcg@10": 0.1899,
+      "precision@5": 0.038,
+      "p50_ms": 0.13,
+      "p95_ms": 0.19,
+      "empty_on_negative": 1,
+      "process_peak_rss_mib": 531.1,
+      "queries": [
+        {
+          "id": "q01-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ]
+          ],
+          "ms": 0.45
+        },
+        {
+          "id": "q01-2",
+          "hits": [],
+          "ms": 0.19
+        },
+        {
+          "id": "q01-3",
+          "hits": [],
+          "ms": 0.15
+        },
+        {
+          "id": "q01-4",
+          "hits": [],
+          "ms": 0.12
+        },
+        {
+          "id": "q01-5",
+          "hits": [],
+          "ms": 0.15
+        },
+        {
+          "id": "q03-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 0.21
+        },
+        {
+          "id": "q03-2",
+          "hits": [],
+          "ms": 0.16
+        },
+        {
+          "id": "q03-3",
+          "hits": [],
+          "ms": 0.19
+        },
+        {
+          "id": "q03-4",
+          "hits": [],
+          "ms": 0.12
+        },
+        {
+          "id": "q03-5",
+          "hits": [],
+          "ms": 0.14
+        },
+        {
+          "id": "q04-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 0.16
+        },
+        {
+          "id": "q04-2",
+          "hits": [],
+          "ms": 0.16
+        },
+        {
+          "id": "q04-3",
+          "hits": [],
+          "ms": 0.15
+        },
+        {
+          "id": "q04-4",
+          "hits": [],
+          "ms": 0.19
+        },
+        {
+          "id": "q04-5",
+          "hits": [],
+          "ms": 0.16
+        },
+        {
+          "id": "q05-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 0.13
+        },
+        {
+          "id": "q05-2",
+          "hits": [],
+          "ms": 0.1
+        },
+        {
+          "id": "q05-3",
+          "hits": [],
+          "ms": 0.14
+        },
+        {
+          "id": "q05-4",
+          "hits": [],
+          "ms": 0.14
+        },
+        {
+          "id": "q05-5",
+          "hits": [],
+          "ms": 0.16
+        },
+        {
+          "id": "q06-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 0.14
+        },
+        {
+          "id": "q06-2",
+          "hits": [],
+          "ms": 0.1
+        },
+        {
+          "id": "q06-3",
+          "hits": [],
+          "ms": 0.13
+        },
+        {
+          "id": "q06-4",
+          "hits": [],
+          "ms": 0.13
+        },
+        {
+          "id": "q06-5",
+          "hits": [],
+          "ms": 0.12
+        },
+        {
+          "id": "q07-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 0.13
+        },
+        {
+          "id": "q07-2",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "q07-3",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "q07-4",
+          "hits": [],
+          "ms": 0.14
+        },
+        {
+          "id": "q07-5",
+          "hits": [],
+          "ms": 0.12
+        },
+        {
+          "id": "q08-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 0.1
+        },
+        {
+          "id": "q08-2",
+          "hits": [],
+          "ms": 0.1
+        },
+        {
+          "id": "q08-3",
+          "hits": [],
+          "ms": 0.12
+        },
+        {
+          "id": "q08-4",
+          "hits": [],
+          "ms": 0.14
+        },
+        {
+          "id": "q08-5",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "q10-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 0.11
+        },
+        {
+          "id": "q10-2",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "q10-3",
+          "hits": [],
+          "ms": 0.14
+        },
+        {
+          "id": "q10-4",
+          "hits": [],
+          "ms": 0.12
+        },
+        {
+          "id": "q10-5",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "q11-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 0.11
+        },
+        {
+          "id": "q11-2",
+          "hits": [],
+          "ms": 0.15
+        },
+        {
+          "id": "q11-3",
+          "hits": [],
+          "ms": 0.12
+        },
+        {
+          "id": "q11-4",
+          "hits": [],
+          "ms": 0.13
+        },
+        {
+          "id": "q11-5",
+          "hits": [],
+          "ms": 0.13
+        },
+        {
+          "id": "q13-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 0.11
+        },
+        {
+          "id": "q13-2",
+          "hits": [],
+          "ms": 0.1
+        },
+        {
+          "id": "q13-3",
+          "hits": [],
+          "ms": 0.14
+        },
+        {
+          "id": "q13-4",
+          "hits": [],
+          "ms": 0.13
+        },
+        {
+          "id": "q13-5",
+          "hits": [],
+          "ms": 0.1
+        },
+        {
+          "id": "q14-1",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 0.13
+        },
+        {
+          "id": "q14-2",
+          "hits": [],
+          "ms": 0.1
+        },
+        {
+          "id": "q14-3",
+          "hits": [],
+          "ms": 0.09
+        },
+        {
+          "id": "q14-4",
+          "hits": [],
+          "ms": 0.13
+        },
+        {
+          "id": "q14-5",
+          "hits": [],
+          "ms": 0.12
+        },
+        {
+          "id": "q15-1",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 0.13
+        },
+        {
+          "id": "q15-2",
+          "hits": [],
+          "ms": 0.14
+        },
+        {
+          "id": "q15-3",
+          "hits": [],
+          "ms": 0.18
+        },
+        {
+          "id": "q15-4",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "q15-5",
+          "hits": [],
+          "ms": 0.17
+        },
+        {
+          "id": "q16-1",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ]
+          ],
+          "ms": 0.12
+        },
+        {
+          "id": "q16-2",
+          "hits": [],
+          "ms": 0.12
+        },
+        {
+          "id": "q16-3",
+          "hits": [],
+          "ms": 0.14
+        },
+        {
+          "id": "q16-4",
+          "hits": [],
+          "ms": 0.14
+        },
+        {
+          "id": "q16-5",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "q19-1",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 0.09
+        },
+        {
+          "id": "q19-2",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "q19-3",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "q19-4",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "q19-5",
+          "hits": [],
+          "ms": 0.14
+        },
+        {
+          "id": "q20-1",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ]
+          ],
+          "ms": 0.11
+        },
+        {
+          "id": "q20-2",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "q20-3",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "q20-4",
+          "hits": [],
+          "ms": 0.13
+        },
+        {
+          "id": "q20-5",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "x01",
+          "hits": [],
+          "ms": 0.16
+        },
+        {
+          "id": "x02",
+          "hits": [],
+          "ms": 0.16
+        },
+        {
+          "id": "x03",
+          "hits": [],
+          "ms": 0.19
+        },
+        {
+          "id": "x04",
+          "hits": [],
+          "ms": 0.19
+        },
+        {
+          "id": "x05",
+          "hits": [],
+          "ms": 0.09
+        },
+        {
+          "id": "x07",
+          "hits": [],
+          "ms": 0.12
+        },
+        {
+          "id": "x08",
+          "hits": [],
+          "ms": 0.15
+        },
+        {
+          "id": "x09",
+          "hits": [],
+          "ms": 0.11
+        },
+        {
+          "id": "x11",
+          "hits": [],
+          "ms": 0.09
+        }
+      ]
+    },
+    "semantic": {
+      "recall@1": 0.9241,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 0.9726,
+      "ndcg@10": 0.9786,
+      "precision@5": 0.2101,
+      "p50_ms": 11.07,
+      "p95_ms": 14.02,
+      "empty_on_negative": 0,
+      "process_peak_rss_mib": 534.2,
+      "queries": [
+        {
+          "id": "q01-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 14.02
+        },
+        {
+          "id": "q01-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 16.47
+        },
+        {
+          "id": "q01-3",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 15.17
+        },
+        {
+          "id": "q01-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 9.51
+        },
+        {
+          "id": "q01-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 12.19
+        },
+        {
+          "id": "q03-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.91
+        },
+        {
+          "id": "q03-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 11.24
+        },
+        {
+          "id": "q03-3",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 11.53
+        },
+        {
+          "id": "q03-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 11.98
+        },
+        {
+          "id": "q03-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 10.9
+        },
+        {
+          "id": "q04-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 9.92
+        },
+        {
+          "id": "q04-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 11.07
+        },
+        {
+          "id": "q04-3",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.49
+        },
+        {
+          "id": "q04-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 12.63
+        },
+        {
+          "id": "q04-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 11.53
+        },
+        {
+          "id": "q05-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 8.54
+        },
+        {
+          "id": "q05-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 13.15
+        },
+        {
+          "id": "q05-3",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 13.0
+        },
+        {
+          "id": "q05-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 12.29
+        },
+        {
+          "id": "q05-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 14.27
+        },
+        {
+          "id": "q06-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ]
+          ],
+          "ms": 9.55
+        },
+        {
+          "id": "q06-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 14.35
+        },
+        {
+          "id": "q06-3",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 12.49
+        },
+        {
+          "id": "q06-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 10.87
+        },
+        {
+          "id": "q06-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 11.74
+        },
+        {
+          "id": "q07-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 9.38
+        },
+        {
+          "id": "q07-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 10.54
+        },
+        {
+          "id": "q07-3",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 12.65
+        },
+        {
+          "id": "q07-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 12.14
+        },
+        {
+          "id": "q07-5",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ]
+          ],
+          "ms": 11.14
+        },
+        {
+          "id": "q08-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 10.11
+        },
+        {
+          "id": "q08-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 11.49
+        },
+        {
+          "id": "q08-3",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 12.37
+        },
+        {
+          "id": "q08-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 11.09
+        },
+        {
+          "id": "q08-5",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 11.67
+        },
+        {
+          "id": "q10-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 9.57
+        },
+        {
+          "id": "q10-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.77
+        },
+        {
+          "id": "q10-3",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.91
+        },
+        {
+          "id": "q10-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.98
+        },
+        {
+          "id": "q10-5",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 11.1
+        },
+        {
+          "id": "q11-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 10.1
+        },
+        {
+          "id": "q11-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.48
+        },
+        {
+          "id": "q11-3",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 12.37
+        },
+        {
+          "id": "q11-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 11.64
+        },
+        {
+          "id": "q11-5",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ]
+          ],
+          "ms": 10.62
+        },
+        {
+          "id": "q13-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 10.8
+        },
+        {
+          "id": "q13-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 10.81
+        },
+        {
+          "id": "q13-3",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 11.24
+        },
+        {
+          "id": "q13-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 11.69
+        },
+        {
+          "id": "q13-5",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 11.07
+        },
+        {
+          "id": "q14-1",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 9.84
+        },
+        {
+          "id": "q14-2",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 11.33
+        },
+        {
+          "id": "q14-3",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.85
+        },
+        {
+          "id": "q14-4",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 11.75
+        },
+        {
+          "id": "q14-5",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 11.92
+        },
+        {
+          "id": "q15-1",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.9
+        },
+        {
+          "id": "q15-2",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.27
+        },
+        {
+          "id": "q15-3",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 11.83
+        },
+        {
+          "id": "q15-4",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 11.46
+        },
+        {
+          "id": "q15-5",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 12.65
+        },
+        {
+          "id": "q16-1",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 9.95
+        },
+        {
+          "id": "q16-2",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 11.71
+        },
+        {
+          "id": "q16-3",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 10.57
+        },
+        {
+          "id": "q16-4",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 10.38
+        },
+        {
+          "id": "q16-5",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 10.78
+        },
+        {
+          "id": "q19-1",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 7.74
+        },
+        {
+          "id": "q19-2",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 11.38
+        },
+        {
+          "id": "q19-3",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 9.44
+        },
+        {
+          "id": "q19-4",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 9.66
+        },
+        {
+          "id": "q19-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 11.61
+        },
+        {
+          "id": "q20-1",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 7.86
+        },
+        {
+          "id": "q20-2",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 11.57
+        },
+        {
+          "id": "q20-3",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 9.63
+        },
+        {
+          "id": "q20-4",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 10.83
+        },
+        {
+          "id": "q20-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 10.57
+        },
+        {
+          "id": "x01",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 12.16
+        },
+        {
+          "id": "x02",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 11.06
+        },
+        {
+          "id": "x03",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 13.3
+        },
+        {
+          "id": "x04",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 11.16
+        },
+        {
+          "id": "x05",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 9.0
+        },
+        {
+          "id": "x07",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 11.3
+        },
+        {
+          "id": "x08",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 9.53
+        },
+        {
+          "id": "x09",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 10.1
+        },
+        {
+          "id": "x11",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ]
+          ],
+          "ms": 9.71
+        }
+      ]
+    },
+    "hybrid_rrf": {
+      "recall@1": 0.8861,
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr@10": 0.9441,
+      "ndcg@10": 0.9571,
+      "precision@5": 0.2101,
+      "p50_ms": 10.94,
+      "p95_ms": 13.16,
+      "empty_on_negative": 0,
+      "process_peak_rss_mib": 534.5,
+      "queries": [
+        {
+          "id": "q01-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 9.13
+        },
+        {
+          "id": "q01-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 11.47
+        },
+        {
+          "id": "q01-3",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 10.5
+        },
+        {
+          "id": "q01-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 10.37
+        },
+        {
+          "id": "q01-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 12.55
+        },
+        {
+          "id": "q03-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 9.71
+        },
+        {
+          "id": "q03-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.92
+        },
+        {
+          "id": "q03-3",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 12.17
+        },
+        {
+          "id": "q03-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.34
+        },
+        {
+          "id": "q03-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 10.92
+        },
+        {
+          "id": "q04-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.59
+        },
+        {
+          "id": "q04-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 9.01
+        },
+        {
+          "id": "q04-3",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 11.07
+        },
+        {
+          "id": "q04-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 11.34
+        },
+        {
+          "id": "q04-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 9.67
+        },
+        {
+          "id": "q05-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 10.52
+        },
+        {
+          "id": "q05-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 9.05
+        },
+        {
+          "id": "q05-3",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.94
+        },
+        {
+          "id": "q05-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 11.54
+        },
+        {
+          "id": "q05-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 9.5
+        },
+        {
+          "id": "q06-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ]
+          ],
+          "ms": 10.12
+        },
+        {
+          "id": "q06-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 10.14
+        },
+        {
+          "id": "q06-3",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 10.25
+        },
+        {
+          "id": "q06-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 11.92
+        },
+        {
+          "id": "q06-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 10.96
+        },
+        {
+          "id": "q07-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 9.18
+        },
+        {
+          "id": "q07-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 12.06
+        },
+        {
+          "id": "q07-3",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 9.63
+        },
+        {
+          "id": "q07-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 10.67
+        },
+        {
+          "id": "q07-5",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ]
+          ],
+          "ms": 11.14
+        },
+        {
+          "id": "q08-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 8.07
+        },
+        {
+          "id": "q08-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 11.72
+        },
+        {
+          "id": "q08-3",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 10.91
+        },
+        {
+          "id": "q08-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 10.09
+        },
+        {
+          "id": "q08-5",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 13.79
+        },
+        {
+          "id": "q10-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 14.63
+        },
+        {
+          "id": "q10-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 14.51
+        },
+        {
+          "id": "q10-3",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 12.51
+        },
+        {
+          "id": "q10-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 11.08
+        },
+        {
+          "id": "q10-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 13.07
+        },
+        {
+          "id": "q11-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 10.67
+        },
+        {
+          "id": "q11-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 12.87
+        },
+        {
+          "id": "q11-3",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 13.13
+        },
+        {
+          "id": "q11-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 14.09
+        },
+        {
+          "id": "q11-5",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ]
+          ],
+          "ms": 12.64
+        },
+        {
+          "id": "q13-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 10.3
+        },
+        {
+          "id": "q13-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 11.45
+        },
+        {
+          "id": "q13-3",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 12.69
+        },
+        {
+          "id": "q13-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 11.44
+        },
+        {
+          "id": "q13-5",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 10.77
+        },
+        {
+          "id": "q14-1",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 11.15
+        },
+        {
+          "id": "q14-2",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 11.33
+        },
+        {
+          "id": "q14-3",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 9.98
+        },
+        {
+          "id": "q14-4",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 13.16
+        },
+        {
+          "id": "q14-5",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 11.41
+        },
+        {
+          "id": "q15-1",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.29
+        },
+        {
+          "id": "q15-2",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 11.01
+        },
+        {
+          "id": "q15-3",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 10.85
+        },
+        {
+          "id": "q15-4",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 9.77
+        },
+        {
+          "id": "q15-5",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 12.07
+        },
+        {
+          "id": "q16-1",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 8.34
+        },
+        {
+          "id": "q16-2",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 11.03
+        },
+        {
+          "id": "q16-3",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 11.57
+        },
+        {
+          "id": "q16-4",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 10.53
+        },
+        {
+          "id": "q16-5",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 10.96
+        },
+        {
+          "id": "q19-1",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 9.99
+        },
+        {
+          "id": "q19-2",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 9.84
+        },
+        {
+          "id": "q19-3",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 11.51
+        },
+        {
+          "id": "q19-4",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 10.57
+        },
+        {
+          "id": "q19-5",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 10.54
+        },
+        {
+          "id": "q20-1",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 9.89
+        },
+        {
+          "id": "q20-2",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 9.5
+        },
+        {
+          "id": "q20-3",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 10.98
+        },
+        {
+          "id": "q20-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 11.61
+        },
+        {
+          "id": "q20-5",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 9.2
+        },
+        {
+          "id": "x01",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 13.02
+        },
+        {
+          "id": "x02",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 12.82
+        },
+        {
+          "id": "x03",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 12.5
+        },
+        {
+          "id": "x04",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 11.43
+        },
+        {
+          "id": "x05",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 11.23
+        },
+        {
+          "id": "x07",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 10.7
+        },
+        {
+          "id": "x08",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 9.91
+        },
+        {
+          "id": "x09",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 11.0
+        },
+        {
+          "id": "x11",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ],
+            [
+              "river-project.pdf",
+              2
+            ],
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ],
+            [
+              "transit-poster.png",
+              null
+            ],
+            [
+              "records-policy.txt",
+              null
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ],
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              2
+            ],
+            [
+              "inventory-poster.png",
+              null
+            ]
+          ],
+          "ms": 9.48
+        }
+      ]
+    },
+    "hybrid_reranked": {
+      "recall@1": 0.8608,
+      "recall@5": 0.8734,
+      "recall@10": 0.8734,
+      "mrr@10": 0.8861,
+      "ndcg@10": 0.8763,
+      "precision@5": 0.1823,
+      "p50_ms": 109.49,
+      "p95_ms": 129.49,
+      "empty_on_negative": 0.2,
+      "process_peak_rss_mib": 595.4,
+      "queries": [
+        {
+          "id": "q01-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ]
+          ],
+          "ms": 163.52
+        },
+        {
+          "id": "q01-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ]
+          ],
+          "ms": 110.01
+        },
+        {
+          "id": "q01-3",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ]
+          ],
+          "ms": 111.91
+        },
+        {
+          "id": "q01-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ]
+          ],
+          "ms": 109.49
+        },
+        {
+          "id": "q01-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ]
+          ],
+          "ms": 114.4
+        },
+        {
+          "id": "q03-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 100.26
+        },
+        {
+          "id": "q03-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 107.26
+        },
+        {
+          "id": "q03-3",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 98.47
+        },
+        {
+          "id": "q03-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 114.19
+        },
+        {
+          "id": "q03-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 113.14
+        },
+        {
+          "id": "q04-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 92.8
+        },
+        {
+          "id": "q04-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 109.03
+        },
+        {
+          "id": "q04-3",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 110.98
+        },
+        {
+          "id": "q04-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 115.82
+        },
+        {
+          "id": "q04-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 102.57
+        },
+        {
+          "id": "q05-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 97.44
+        },
+        {
+          "id": "q05-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 108.56
+        },
+        {
+          "id": "q05-3",
+          "hits": [],
+          "ms": 116.79
+        },
+        {
+          "id": "q05-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 107.74
+        },
+        {
+          "id": "q05-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 104.04
+        },
+        {
+          "id": "q06-1",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 91.87
+        },
+        {
+          "id": "q06-2",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 102.61
+        },
+        {
+          "id": "q06-3",
+          "hits": [],
+          "ms": 127.14
+        },
+        {
+          "id": "q06-4",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 142.64
+        },
+        {
+          "id": "q06-5",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 121.2
+        },
+        {
+          "id": "q07-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 109.42
+        },
+        {
+          "id": "q07-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 110.9
+        },
+        {
+          "id": "q07-3",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 115.06
+        },
+        {
+          "id": "q07-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 105.93
+        },
+        {
+          "id": "q07-5",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 115.74
+        },
+        {
+          "id": "q08-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 92.01
+        },
+        {
+          "id": "q08-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 109.04
+        },
+        {
+          "id": "q08-3",
+          "hits": [],
+          "ms": 114.77
+        },
+        {
+          "id": "q08-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 105.49
+        },
+        {
+          "id": "q08-5",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 117.74
+        },
+        {
+          "id": "q10-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 95.29
+        },
+        {
+          "id": "q10-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 99.7
+        },
+        {
+          "id": "q10-3",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 109.72
+        },
+        {
+          "id": "q10-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 106.76
+        },
+        {
+          "id": "q10-5",
+          "hits": [],
+          "ms": 107.96
+        },
+        {
+          "id": "q11-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 102.42
+        },
+        {
+          "id": "q11-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 110.81
+        },
+        {
+          "id": "q11-3",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 115.32
+        },
+        {
+          "id": "q11-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              2
+            ]
+          ],
+          "ms": 123.49
+        },
+        {
+          "id": "q11-5",
+          "hits": [],
+          "ms": 110.93
+        },
+        {
+          "id": "q13-1",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 93.54
+        },
+        {
+          "id": "q13-2",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 102.5
+        },
+        {
+          "id": "q13-3",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 113.24
+        },
+        {
+          "id": "q13-4",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 98.88
+        },
+        {
+          "id": "q13-5",
+          "hits": [
+            [
+              "river-project.pdf",
+              3
+            ]
+          ],
+          "ms": 101.63
+        },
+        {
+          "id": "q14-1",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 99.62
+        },
+        {
+          "id": "q14-2",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 103.55
+        },
+        {
+          "id": "q14-3",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 101.75
+        },
+        {
+          "id": "q14-4",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 108.9
+        },
+        {
+          "id": "q14-5",
+          "hits": [],
+          "ms": 101.44
+        },
+        {
+          "id": "q15-1",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 99.34
+        },
+        {
+          "id": "q15-2",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 110.77
+        },
+        {
+          "id": "q15-3",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 127.88
+        },
+        {
+          "id": "q15-4",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 115.53
+        },
+        {
+          "id": "q15-5",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 120.22
+        },
+        {
+          "id": "q16-1",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ]
+          ],
+          "ms": 99.9
+        },
+        {
+          "id": "q16-2",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ]
+          ],
+          "ms": 113.12
+        },
+        {
+          "id": "q16-3",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ]
+          ],
+          "ms": 114.26
+        },
+        {
+          "id": "q16-4",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ]
+          ],
+          "ms": 115.1
+        },
+        {
+          "id": "q16-5",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ]
+          ],
+          "ms": 109.32
+        },
+        {
+          "id": "q19-1",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 94.95
+        },
+        {
+          "id": "q19-2",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 120.08
+        },
+        {
+          "id": "q19-3",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 109.67
+        },
+        {
+          "id": "q19-4",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 103.15
+        },
+        {
+          "id": "q19-5",
+          "hits": [],
+          "ms": 112.07
+        },
+        {
+          "id": "q20-1",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ]
+          ],
+          "ms": 100.33
+        },
+        {
+          "id": "q20-2",
+          "hits": [],
+          "ms": 109.43
+        },
+        {
+          "id": "q20-3",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ]
+          ],
+          "ms": 112.75
+        },
+        {
+          "id": "q20-4",
+          "hits": [],
+          "ms": 116.22
+        },
+        {
+          "id": "q20-5",
+          "hits": [
+            [
+              "inventory-poster.png",
+              null
+            ]
+          ],
+          "ms": 115.89
+        },
+        {
+          "id": "x01",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ],
+            [
+              "harbor-handbook.pdf",
+              3
+            ]
+          ],
+          "ms": 129.49
+        },
+        {
+          "id": "x02",
+          "hits": [
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 169.08
+        },
+        {
+          "id": "x03",
+          "hits": [
+            [
+              "records-policy.txt",
+              null
+            ]
+          ],
+          "ms": 184.6
+        },
+        {
+          "id": "x04",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 127.74
+        },
+        {
+          "id": "x05",
+          "hits": [
+            [
+              "lab-notes.md",
+              null
+            ],
+            [
+              "river-project.pdf",
+              1
+            ]
+          ],
+          "ms": 105.09
+        },
+        {
+          "id": "x07",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              1
+            ]
+          ],
+          "ms": 116.5
+        },
+        {
+          "id": "x08",
+          "hits": [
+            [
+              "harbor-handbook.pdf",
+              2
+            ]
+          ],
+          "ms": 108.97
+        },
+        {
+          "id": "x09",
+          "hits": [
+            [
+              "transit-poster.png",
+              null
+            ]
+          ],
+          "ms": 126.16
+        },
+        {
+          "id": "x11",
+          "hits": [],
+          "ms": 107.8
+        }
+      ]
+    }
+  }
+}

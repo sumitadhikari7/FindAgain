@@ -1,0 +1,21 @@
+model,id,outcome,claims,source_supported,citation_accurate,numeric_claims,numeric_accurate,notes
+qwen2.5:0.5b,q01-2,correct,1,1,1,1,1,Quoted Saturday closing at 13:15 UTC from page 1.
+qwen2.5:0.5b,q03-2,correct,1,1,1,1,1,Cited the 28-day filter interval on page 2 for Compressor X7.
+qwen2.5:0.5b,q07-2,correct,1,1,1,1,1,Quoted the 2031-05-12 field survey date from page 1.
+qwen2.5:0.5b,q14-2,correct,2,2,2,2,2,Correct 19-day printed retention plus a grounded but unrequested 73-day digital retention detail.
+qwen2.5:0.5b,q19-2,correct,1,1,1,1,1,Cited the OCR poster with the 21:10 UTC final departure.
+qwen2.5:0.5b,x01,missed,0,0,0,0,0,No displayed answer despite supporting pages for 13:15 UTC and the North Courtyard.
+qwen2.5:0.5b,x03,partial,3,3,3,3,3,Cited 19 days for printed records but omitted 11 days for gear and included unrelated 73-day and 28-day facts.
+qwen2.5:0.5b,x07,abstained,0,0,0,0,0,The catalog has Saturday hours only.
+qwen2.5:0.5b,x08,abstained,0,0,0,0,0,The catalog has the X7 interval only.
+qwen2.5:0.5b,x11,abstained,0,0,0,0,0,The catalog does not discuss Pride and Prejudice.
+qwen2.5:1.5b,q01-2,correct,1,1,1,1,1,Quoted Saturday closing at 13:15 UTC from page 1.
+qwen2.5:1.5b,q03-2,correct,1,1,1,1,1,Cited the 28-day filter interval on page 2 for Compressor X7.
+qwen2.5:1.5b,q07-2,correct,1,1,1,1,1,Quoted the 2031-05-12 field survey date from page 1.
+qwen2.5:1.5b,q14-2,correct,1,1,1,1,1,Quoted 19-day printed retention from the records policy.
+qwen2.5:1.5b,q19-2,correct,1,1,1,1,1,Cited the OCR poster with the 21:10 UTC final departure.
+qwen2.5:1.5b,x01,missed,0,0,0,0,0,No displayed answer despite supporting pages for 13:15 UTC and the North Courtyard.
+qwen2.5:1.5b,x03,partial,1,1,1,1,1,Quoted 19 days for printed records but omitted 11 days for gear.
+qwen2.5:1.5b,x07,abstained,0,0,0,0,0,The catalog has Saturday hours only.
+qwen2.5:1.5b,x08,abstained,0,0,0,0,0,The catalog has the X7 interval only.
+qwen2.5:1.5b,x11,abstained,0,0,0,0,0,The catalog does not discuss Pride and Prejudice.
