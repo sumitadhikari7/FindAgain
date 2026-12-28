@@ -96,7 +96,7 @@ def ask_ollama(question: str, passages: list[str]) -> AnswerDraft | None:
     body = json.dumps({
         "model": model,
         "stream": False,
-        "keep_alive": 0,
+        "keep_alive": os.environ.get("FINDAGAIN_OLLAMA_KEEP_ALIVE", 0),
         "format": schema,
         "options": {"temperature": 0, "num_ctx": 4096, "num_predict": 480},
         "messages": [
@@ -105,8 +105,8 @@ def ask_ollama(question: str, passages: list[str]) -> AnswerDraft | None:
         ],
     })
 
-    # The loopback connection keeps document content on the host and avoids proxy settings.
-    client = HTTPConnection("127.0.0.1", 11434, timeout=120)
+    # Deployment can select a private container hostname. Local use defaults to loopback.
+    client = HTTPConnection(os.environ.get("FINDAGAIN_OLLAMA_HOST", "127.0.0.1"), 11434, timeout=120)
     try:
         client.request("POST", "/api/chat", body=body, headers={"Content-Type": "application/json"})
         response = client.getresponse()

@@ -1,3 +1,4 @@
+import os
 import sqlite3
 from functools import cache
 from textwrap import shorten
@@ -13,9 +14,13 @@ MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 PASSAGE_CACHE_KEY = f"{MODEL_NAME}:tokens-overlap32:normalized-f32:v1"
 
 
+def model_cache_folder() -> str:
+    return os.environ.get("HF_HUB_CACHE", "data/models")
+
+
 @cache
 def load_model() -> SentenceTransformer:
-    return SentenceTransformer(MODEL_NAME, device="cpu", cache_folder="data/models")
+    return SentenceTransformer(MODEL_NAME, device="cpu", cache_folder=model_cache_folder())
 
 
 def split_passages(text: str, model: SentenceTransformer) -> list[str]:

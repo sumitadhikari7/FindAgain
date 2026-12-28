@@ -89,11 +89,13 @@ def retrieve_evidence(connection: sqlite3.Connection, question: str) -> list[Sea
 def load_verifier():
     from sentence_transformers import CrossEncoder
 
+    from .semantic import model_cache_folder
+
     return CrossEncoder(
         VERIFIER_MODEL,
         device="cpu",
         max_length=512,
-        cache_folder="data/models",
+        cache_folder=model_cache_folder(),
         model_kwargs={"use_safetensors": True},
     )
 

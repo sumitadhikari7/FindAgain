@@ -6,7 +6,7 @@ from sentence_transformers import CrossEncoder
 from torch.nn import Identity
 
 from .search import SearchResult, query_terms, search_fts
-from .semantic import semantic_search
+from .semantic import model_cache_folder, semantic_search
 
 
 COMMON_WORDS = frozenset(
@@ -26,7 +26,7 @@ def load_reranker() -> CrossEncoder:
     return CrossEncoder(
         RERANKER_MODEL,
         device="cpu",
-        cache_folder="data/models",
+        cache_folder=model_cache_folder(),
         model_kwargs={"use_safetensors": True},
     )
 
