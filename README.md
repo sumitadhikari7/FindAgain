@@ -203,6 +203,8 @@ Both models missed an answerable multi-page question and gave a partial answer t
 
 Private mode uses a single library on the host. Access it from loopback, through SSH, or behind an authenticated gateway. The public demo uses a separate read-only catalog generated from synthetic documents and blocks upload and management requests. Once the local models are cached, extraction, search, and answer generation can run offline. See [the deployment guide](docs/deployment.md) for production builds, temporary and persistent storage, gateway settings, and CPU and RAM measurements.
 
+For the containerized public demo on a 2-OCPU, 12 GB Ubuntu ARM64 VM, follow the [Oracle Ampere A1 runbook](docs/oracle-ampere.md).
+
 ## Known limitations
 
 - The private API is for one trusted workspace. Shared hosting with uploaded files requires user-specific authorization, quotas, and parser isolation.
