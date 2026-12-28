@@ -13,6 +13,7 @@ from fastapi import Body, FastAPI, File, Header, HTTPException, Query, Request, 
 from fastapi import Path as PathParameter
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from .answer import Answer, AnswerUnavailable, answer_labeled_section, generate_answer
 from .answer_evidence import VerifierUnavailable, retrieve_evidence
@@ -297,3 +298,8 @@ def answer(
 
     response.headers["Cache-Control"] = "no-store"
     return result
+
+
+# Register the frontend last so API and documentation routes take precedence.
+if frontend_directory := os.environ.get("FINDAGAIN_FRONTEND_DIR"):
+    app.mount("/", StaticFiles(directory=frontend_directory, html=True), name="frontend")
