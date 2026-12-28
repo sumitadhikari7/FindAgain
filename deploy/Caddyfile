@@ -1,0 +1,39 @@
+{
+    admin off
+    email {$FINDAGAIN_ACME_EMAIL}
+    servers {
+        timeouts {
+            read_header 5s
+            read_body 10s
+            write 150s
+            idle 30s
+        }
+    }
+}
+
+{$FINDAGAIN_DOMAIN} {
+    encode gzip
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+        X-Frame-Options DENY
+    }
+    reverse_proxy app:8000 {
+        header_up Host 127.0.0.1
+        header_up X-Forwarded-For {http.request.remote.host}
+        transport http {
+            dial_timeout 3s
+            response_header_timeout 140s
+        }
+    }
+}
+
+http://:2016 {
+    bind 127.0.0.1
+    handle /healthz {
+        reverse_proxy app:8000 {
+            header_up Host 127.0.0.1
+        }
+    }
+    respond 404
+}
