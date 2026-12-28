@@ -5,10 +5,12 @@ from textwrap import shorten
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
+from .embedding_cache import passage_vectors
 from .search import SearchResult
 
 
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
+PASSAGE_CACHE_KEY = f"{MODEL_NAME}:tokens-overlap32:normalized-f32:v1"
 
 
 @cache
@@ -33,6 +35,16 @@ def split_passages(text: str, model: SentenceTransformer) -> list[str]:
     return passages
 
 
+def index_passages(connection: sqlite3.Connection, entries: list[tuple[int, str]]):
+    model = load_model()
+    with connection:
+        return passage_vectors(
+            connection, PASSAGE_CACHE_KEY, entries,
+            lambda text: split_passages(text, model),
+            lambda passages: model.encode(passages, normalize_embeddings=True, show_progress_bar=False),
+        )
+
+
 def semantic_search(connection: sqlite3.Connection, query: str, *, limit: int = 10) -> list[SearchResult]:
     """Rank notes, screenshots, and PDF pages by their best passage's cosine similarity."""
     if not any(character.isalnum() for character in query):
@@ -40,7 +52,7 @@ def semantic_search(connection: sqlite3.Connection, query: str, *, limit: int = 
 
     entries = connection.execute(
         """
-        SELECT files.name, files.source_path, extracted_text.page_number, extracted_text.text, files.id
+        SELECT files.name, files.source_path, extracted_text.page_number, extracted_text.text, files.id, extracted_text.id
         FROM extracted_text
         JOIN files ON files.id = extracted_text.file_id
         ORDER BY extracted_text.id
@@ -52,8 +64,12 @@ def semantic_search(connection: sqlite3.Connection, query: str, *, limit: int = 
     model = load_model()
     passages = []
     entry_indices = []
-    for index, (_, _, _, text, _) in enumerate(entries):
-        for passage in split_passages(text, model):
+    vectors = []
+    indexed = index_passages(connection, [(entry[5], entry[3]) for entry in entries])
+    for index, (_, _, _, _, _, entry_id) in enumerate(entries):
+        chunks, embeddings = indexed[entry_id]
+        vectors.extend(embeddings)
+        for passage in chunks:
             passages.append(passage)
             entry_indices.append(index)
 
@@ -61,9 +77,8 @@ def semantic_search(connection: sqlite3.Connection, query: str, *, limit: int = 
         return []
 
     query_vector = model.encode(query, normalize_embeddings=True)
-    passage_vectors = model.encode(passages, normalize_embeddings=True, show_progress_bar=False)
     # With unit-length vectors, a dot product gives cosine similarity.
-    scores = passage_vectors @ query_vector
+    scores = np.asarray(vectors) @ query_vector
 
     results = []
     seen = set()
@@ -72,7 +87,7 @@ def semantic_search(connection: sqlite3.Connection, query: str, *, limit: int = 
         if entry_index in seen:
             continue
 
-        name, source_path, page_number, _, file_id = entries[entry_index]
+        name, source_path, page_number, _, file_id, _ = entries[entry_index]
         passage = passages[passage_index]
         snippet = shorten(passage, width=240, placeholder="…")
         results.append(

@@ -49,6 +49,16 @@ def initialize_database(connection: sqlite3.Connection) -> None:
             """
         )
 
+        connection.execute("""
+            CREATE TABLE IF NOT EXISTS passage_embeddings (
+                entry_id INTEGER NOT NULL REFERENCES extracted_text(id) ON DELETE CASCADE,
+                cache_key TEXT NOT NULL,
+                text_digest TEXT NOT NULL,
+                passages_json TEXT NOT NULL,
+                vectors BLOB NOT NULL,
+                PRIMARY KEY (entry_id, cache_key)
+            )
+        """)
         # Databases from step 1 already contain text. Index those rows once.
         if connection.execute("PRAGMA user_version").fetchone()[0] == 0:
             connection.execute("INSERT INTO text_search(text_search) VALUES ('rebuild')")
