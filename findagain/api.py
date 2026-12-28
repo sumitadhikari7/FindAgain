@@ -34,6 +34,11 @@ FILE_TYPES = {
     ".txt": "text/plain",
     ".md": "text/plain",
 }
+IMAGE_SIGNATURES = {
+    ".png": b"\x89PNG\r\n\x1a\n",
+    ".jpg": b"\xff\xd8\xff",
+    ".jpeg": b"\xff\xd8\xff",
+}
 
 
 @dataclass(frozen=True)
@@ -94,6 +99,13 @@ def upload_file(
     if file.size is not None and file.size > MAX_UPLOAD_BYTES:
         raise HTTPException(status_code=413, detail="Choose a file no larger than 25 MB.")
 
+    signature = IMAGE_SIGNATURES.get(Path(name).suffix.lower())
+    if signature:
+        valid_image = file.file.read(len(signature)) == signature
+        file.file.seek(0)
+        if not valid_image:
+            raise HTTPException(status_code=415, detail="The image contents do not match its extension.")
+
     database = request.app.state.database
     uploads = database.parent / "uploads"
     folder = None
@@ -114,7 +126,9 @@ def upload_file(
             connection.execute("PRAGMA foreign_keys = ON")
             file_id = save_file(connection, path.resolve(), kind, entries)
         saved = True
-    except (ValueError, pymupdf.FileDataError) as error:
+    except (UnicodeDecodeError, pymupdf.FileDataError) as error:
+        raise HTTPException(status_code=422, detail="The uploaded file could not be decoded.") from error
+    except ValueError as error:
         raise HTTPException(status_code=422, detail=str(error)) from error
     except (OSError, sqlite3.Error) as error:
         logger.exception("Upload failed")
