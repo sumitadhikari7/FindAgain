@@ -1,0 +1,20 @@
+{"id":"v01","supported":true,"evidence":"The maintenance hall closes at 13:15 UTC on Saturdays.","claim":"On Saturdays, the maintenance hall closes at 13:15 UTC."}
+{"id":"v02","supported":false,"evidence":"The maintenance hall closes at 13:15 UTC on Saturdays.","claim":"The maintenance hall closes at 13:15 UTC on Fridays."}
+{"id":"v03","supported":false,"evidence":"The maintenance hall closes at 13:15 UTC on Saturdays.","claim":"The maintenance hall closes at 13:51 UTC on Saturdays."}
+{"id":"v04","supported":true,"evidence":"The printed copy is shredded after 19 days.","claim":"The paper copy is destroyed after 19 days."}
+{"id":"v05","supported":false,"evidence":"Printed incident reports are kept for 19 days. Digital incident reports are kept for 73 days.","claim":"Digital incident reports are kept for 19 days."}
+{"id":"v06","supported":false,"evidence":"Printed incident reports are kept for 19 days. Digital incident reports are kept for 73 days.","claim":"Printed incident reports are kept for 73 days."}
+{"id":"v07","supported":true,"evidence":"All workshops close during the annual inspection. The maintenance hall is a workshop.","claim":"The maintenance hall closes during the annual inspection."}
+{"id":"v08","supported":false,"evidence":"The east entrance requires a blue badge.","claim":"The west entrance requires a blue badge."}
+{"id":"v09","supported":true,"evidence":"The secondary assembly point is the North Courtyard.","claim":"The North Courtyard is the backup gathering location."}
+{"id":"v10","supported":false,"evidence":"The secondary assembly point is the North Courtyard.","claim":"The North Courtyard is the primary assembly point."}
+{"id":"v11","supported":true,"evidence":"Cabinet M4 holds the compressor inspection log.","claim":"The compressor inspection log is kept in M4."}
+{"id":"v12","supported":false,"evidence":"Cabinet M4 holds the compressor inspection log.","claim":"The compressor filter is stored in cabinet M4."}
+{"id":"v13","supported":true,"evidence":"The last shuttle departs at 21:10 UTC from Gate Seven.","claim":"Gate Seven is the final shuttle's departure point."}
+{"id":"v14","supported":false,"evidence":"The last shuttle departs at 21:10 UTC from Gate Seven.","claim":"The first shuttle departs at 21:10 UTC."}
+{"id":"v15","supported":true,"evidence":"The draft is due on 2031-06-03.","claim":"The deadline for the draft is 2031-06-03."}
+{"id":"v16","supported":false,"evidence":"The draft is due on 2031-06-03.","claim":"The draft is due on 2031-05-12."}
+{"id":"v17","supported":true,"evidence":"Each water sample must contain 250 millilitres.","claim":"The required volume per water sample is 250 millilitres."}
+{"id":"v18","supported":false,"evidence":"Each water sample must contain 250 millilitres.","claim":"Each water sample must contain 250 litres."}
+{"id":"v19","supported":true,"evidence":"Employees may use the workshop. Visitors may not use the workshop.","claim":"Visitors are prohibited from using the workshop."}
+{"id":"v20","supported":false,"evidence":"Employees may use the workshop. Visitors may not use the workshop.","claim":"Visitors may use the workshop."}
