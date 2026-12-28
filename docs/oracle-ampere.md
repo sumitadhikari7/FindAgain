@@ -22,7 +22,7 @@ export SSH_PUBLIC_KEY="$HOME/.ssh/id_ed25519.pub"
 nsg_id=$(oci network nsg create --compartment-id "$OCI_COMPARTMENT_ID" \
   --vcn-id "$OCI_VCN_ID" --display-name findagain-demo --query 'data.id' --raw-output)
 
-oci network nsg rules add --network-security-group-id "$nsg_id" --security-rules "[
+oci network nsg rules add --nsg-id "$nsg_id" --security-rules "[
   {\"direction\":\"INGRESS\",\"protocol\":\"6\",\"source\":\"$ADMIN_CIDR\",\"tcpOptions\":{\"destinationPortRange\":{\"min\":22,\"max\":22}}},
   {\"direction\":\"INGRESS\",\"protocol\":\"6\",\"source\":\"0.0.0.0/0\",\"tcpOptions\":{\"destinationPortRange\":{\"min\":80,\"max\":80}}},
   {\"direction\":\"INGRESS\",\"protocol\":\"6\",\"source\":\"0.0.0.0/0\",\"tcpOptions\":{\"destinationPortRange\":{\"min\":443,\"max\":443}}},
@@ -124,7 +124,7 @@ From another network, confirm HTTP redirects to HTTPS, SSH follows the OCI allow
 
 The app initializes its versioned SQLite catalog and precomputes embeddings in `demo-catalog`. MiniLM, the reranker, and the NLI verifier are cached in `embedding-models`. Ollama pulls Qwen into `ollama-models`. Caddy retains certificate state in its own volumes. An unchanged release reuses the catalog and models on restart. The serving process runs the Hugging Face models in offline mode. To require an offline app bootstrap after setup, add `FINDAGAIN_SETUP_OFFLINE=1` to `.env`. Ollama remains on Docker networking with no published port.
 
-The demo allows up to 45 API calls per IP, 90 API calls globally, and four answer calls globally per minute. It admits one inference or page render at a time. Caddy overwrites client forwarding information and bounds header, body, and upstream wait times. API access logs are disabled. Container health checks report readiness, and Docker restarts long-running services when their processes exit. An unhealthy process that remains running requires operator intervention. Keep this stack on a dedicated VM or Docker host with only trusted workloads and no private FindAgain files or volumes.
+The demo allows up to 45 API calls per IP, 90 API calls globally, and four answer calls globally per minute. It admits one inference or page render at a time. Caddy overwrites client forwarding information, bounds header, body, and upstream wait times, and strips request fields from error logs. API access logs are disabled. Container health checks report readiness, and Docker restarts long-running services when their processes exit. An unhealthy process that remains running requires operator intervention. Keep this stack on a dedicated VM or Docker host with only trusted workloads and no private FindAgain files or volumes.
 
 ## 4. Measure and operate
 
@@ -140,3 +140,20 @@ Run the restart benchmark during a maintenance window. It verifies HTTPS, servic
 - CPython 3.12 dependencies were resolved for Linux aarch64 and x86-64. The ARM64 wheel set includes the CPU build of PyTorch and binary wheels for PyMuPDF, NumPy, SciPy, scikit-learn, tokenizers, safetensors, and Pydantic Core.
 - The Debian base provides ARM64 Tesseract and English data. The model weights use the same architecture-independent formats for MiniLM, the cross-encoder, and the NLI verifier. The Python stack still needs an on-host inference check on Ampere. [Debian Tesseract](https://packages.debian.org/bookworm/tesseract-ocr) · [PyTorch CPU wheels](https://download.pytorch.org/whl/cpu/torch/)
 - The pinned Python, Node, Caddy, and Ollama image indexes include Linux ARM64 manifests. [Ollama Docker guide](https://docs.ollama.com/docker)
+
+## Measured local deployment
+
+The full stack was built and tested on an x86-64 Intel Core i5-1135G7 workstation with eight logical CPUs. An initial startup with empty model volumes and images already present took 203 s, including downloads and preparation. The final patched image was tested after a restart with persistent caches and offline Hugging Face bootstrap.
+
+| Measurement | Local result |
+|---|---:|
+| Cached restart to HTTPS readiness | 37.17 s |
+| First semantic query | 517.81 ms |
+| First Qwen answer with evidence checks | 9.45 s |
+| 10 simultaneous semantic requests | 1 accepted in 20.32 ms, 9 throttled |
+| Peak summed container working set | 1,354.8 MiB |
+| Peak summed CPU | 412% of a single core |
+
+The [raw benchmark record](../evaluation/results/deployment-amd64.json) samples the app, Ollama, and gateway together. The initial and restart measurements include health-check delays and workstation load. The one accepted burst request provides a latency observation for that request. The smoke test also checked the private Ollama and app ports, the read-only API, OCR retrieval, all retrieval modes, and the PDF underline.
+
+All 53 pinned ARM64 or universal wheels downloaded successfully, and the 13 architecture-specific wheels contained AArch64 shared libraries. OCI provisioning, native execution, public certificate issuance, and performance on the 2-OCPU Ampere A1 still require verification on the target VM.

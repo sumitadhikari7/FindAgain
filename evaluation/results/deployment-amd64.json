@@ -1,0 +1,137 @@
+{
+  "platform": "x86_64 / 8 CPUs",
+  "restart_to_https_ready_s": 37.17,
+  "first_semantic_ms": 517.81,
+  "first_answer_ms": 9449.32,
+  "concurrent_requests": 10,
+  "status_counts": {
+    "200": 1,
+    "429": 9
+  },
+  "successful_p50_ms": 20.32,
+  "successful_p95_ms": 20.32,
+  "peak_working_set_mib": 1354.8,
+  "peak_cpu_one_core_percent": 412.41,
+  "resource_samples": [
+    {
+      "containers": 3,
+      "working_set_mib": 578.6,
+      "cpu_one_core_percent": 102.3
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 149.0,
+      "cpu_one_core_percent": 101.14
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 176.6,
+      "cpu_one_core_percent": 101.48
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 221.2,
+      "cpu_one_core_percent": 141.67
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 249.4,
+      "cpu_one_core_percent": 100.6
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 294.7,
+      "cpu_one_core_percent": 107.42
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 313.7,
+      "cpu_one_core_percent": 109.32
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 339.0,
+      "cpu_one_core_percent": 101.83
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 363.5,
+      "cpu_one_core_percent": 101.41
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 398.6,
+      "cpu_one_core_percent": 101.47
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 163.9,
+      "cpu_one_core_percent": 107.4
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 199.5,
+      "cpu_one_core_percent": 139.77
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 273.8,
+      "cpu_one_core_percent": 101.63
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 323.7,
+      "cpu_one_core_percent": 101.82
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 372.1,
+      "cpu_one_core_percent": 115.81
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 387.9,
+      "cpu_one_core_percent": 106.57
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 423.2,
+      "cpu_one_core_percent": 139.39
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 436.8,
+      "cpu_one_core_percent": 109.16
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 464.7,
+      "cpu_one_core_percent": 75.98
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 893.2,
+      "cpu_one_core_percent": 121.43
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 1069.6,
+      "cpu_one_core_percent": 412.41
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 1156.6,
+      "cpu_one_core_percent": 228.58
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 1197.8,
+      "cpu_one_core_percent": 128.41
+    },
+    {
+      "containers": 3,
+      "working_set_mib": 1354.8,
+      "cpu_one_core_percent": 20.74
+    }
+  ]
+}
