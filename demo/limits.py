@@ -1,7 +1,11 @@
+from asyncio import TimeoutError, wait_for
 from collections import deque
 from time import monotonic
 
 from fastapi.responses import JSONResponse
+
+
+ANSWER_BODY_SECONDS = 5
 
 
 class DemoLimits:
@@ -44,8 +48,14 @@ class DemoLimits:
         try:
             if answering:
                 body = bytearray()
+                deadline = monotonic() + ANSWER_BODY_SECONDS
                 while True:
-                    message = await receive()
+                    try:
+                        message = await wait_for(receive(), deadline - monotonic())
+                    except TimeoutError:
+                        await JSONResponse({"detail": "The question upload took too long."},
+                                           status_code=408)(scope, receive, send)
+                        return
                     if message["type"] == "http.disconnect":
                         return
                     chunk = message.get("body", b"")
