@@ -6,6 +6,25 @@ from demo.limits import DemoLimits
 
 
 class DemoLimitsTests(unittest.IsolatedAsyncioTestCase):
+    async def test_one_client_cannot_consume_the_whole_request_budget(self):
+        async def target(scope, receive, send):
+            await send({"type": "http.response.start", "status": 200, "headers": []})
+
+        guard = DemoLimits(target)
+        for address, expected in [("192.0.2.1", 200)] * 45 + [
+            ("192.0.2.1", 429), ("192.0.2.2", 200),
+        ]:
+            events = []
+
+            async def send(event):
+                events.append(event)
+
+            await guard(
+                {"type": "http", "method": "GET", "path": "/api/files", "client": (address, 0)},
+                None, send,
+            )
+            self.assertEqual(events[0]["status"], expected)
+
     async def test_expensive_requests_share_one_slot_while_listing_stays_available(self):
         started, release = Event(), Event()
 

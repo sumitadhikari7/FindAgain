@@ -15,6 +15,7 @@ class DemoLimits:
         self.target = target
         self.requests = deque()
         self.answers = deque()
+        self.clients = {}
         self.inference_active = False
 
     async def __call__(self, scope, receive, send):
@@ -31,16 +32,24 @@ class DemoLimits:
             return
 
         now = monotonic()
+        client = (scope.get("client") or ("unknown",))[0]
+        for address, requests in list(self.clients.items()):
+            while requests and now - requests[0] >= 60:
+                requests.popleft()
+            if not requests:
+                del self.clients[address]
         for window in (self.requests, self.answers):
             while window and now - window[0] >= 60:
                 window.popleft()
         expensive = path in {"/api/search", "/api/answer"} or "/pages/" in path
-        if len(self.requests) >= 90 or (answering and len(self.answers) >= 4) or (expensive and self.inference_active):
+        if (len(self.requests) >= 90 or len(self.clients.get(client, ())) >= 45
+                or (answering and len(self.answers) >= 4) or (expensive and self.inference_active)):
             await JSONResponse({"detail": "The demo is busy. Try again shortly."}, status_code=429,
                                headers={"Retry-After": "10"})(scope, receive, send)
             return
 
         self.requests.append(now)
+        self.clients.setdefault(client, deque()).append(now)
         if answering:
             self.answers.append(now)
         if expensive:
