@@ -1,11 +1,43 @@
 import unittest
-from asyncio import Event
+from asyncio import Event, create_task
 from unittest.mock import patch
 
 from demo.limits import DemoLimits
 
 
 class DemoLimitsTests(unittest.IsolatedAsyncioTestCase):
+    async def test_expensive_requests_share_one_slot_while_listing_stays_available(self):
+        started, release = Event(), Event()
+
+        async def target(scope, receive, send):
+            if scope["path"] == "/api/search":
+                started.set()
+                await release.wait()
+            await send({"type": "http.response.start", "status": 200, "headers": []})
+
+        async def status(guard, path):
+            events = []
+
+            async def receive():
+                raise AssertionError("GET should not read a request body")
+
+            async def send(event):
+                events.append(event)
+
+            await guard({"type": "http", "method": "GET", "path": path}, receive, send)
+            return events[0]["status"]
+
+        demo = DemoLimits(target)
+        search = create_task(status(demo, "/api/search"))
+        try:
+            await started.wait()
+            self.assertEqual(await status(demo, "/api/files/1/pages/1"), 429)
+            self.assertEqual(await status(demo, "/api/files"), 200)
+        finally:
+            release.set()
+            self.assertEqual(await search, 200)
+        self.assertEqual(await status(demo, "/api/files/1/pages/1"), 200)
+
     async def test_stalled_body_releases_the_inference_slot(self):
         calls, events = [], []
 
