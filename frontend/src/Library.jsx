@@ -4,7 +4,7 @@ export function originalUrl(fileId) {
   return `/api/files/${fileId}`;
 }
 
-export function Library({ onOpenPdf, onFileChanged }) {
+export function Library({ onOpenPdf, onFileChanged, readOnly }) {
   const [files, setFiles] = useState(null);
   const [selected, setSelected] = useState(false);
   const [uploading, setUploading] = useState(false);
@@ -86,10 +86,10 @@ export function Library({ onOpenPdf, onFileChanged }) {
   return (
     <section className="library" aria-labelledby="library-title">
       <div className="library-heading">
-        <h2 id="library-title">Your files</h2>
+        <h2 id="library-title">{readOnly ? "Demo documents" : "Your files"}</h2>
         {files !== null && <span>{files.length} {files.length === 1 ? 'file' : 'files'}</span>}
       </div>
-      <form className="upload" onSubmit={upload}>
+      {readOnly === false && <form className="upload" onSubmit={upload}>
         <label htmlFor="file">Add a file</label>
         <div className="upload-row">
           <input id="file" name="file" type="file" accept=".pdf,.png,.jpg,.jpeg,.txt,.md"
@@ -98,7 +98,7 @@ export function Library({ onOpenPdf, onFileChanged }) {
             {uploading ? 'Indexing…' : 'Upload'}
           </button>
         </div>
-      </form>
+      </form>}
       {success && <p role="status">{success}</p>}
       {uploadError && <p className="error" role="alert">{uploadError}</p>}
       {loadError && <p className="error" role="alert">{loadError}</p>}
@@ -114,7 +114,7 @@ export function Library({ onOpenPdf, onFileChanged }) {
             ) : (
               <a href={originalUrl(file.id)} target="_blank" rel="noreferrer">{file.name}</a>
             )}
-            {file.uploaded && <span className="file-actions">
+            {readOnly === false && file.uploaded && <span className="file-actions">
               <button type="button" disabled={managing} onClick={() => manage(file, false)}>Rename</button>
               <button type="button" disabled={managing} onClick={() => manage(file, true)}>Remove</button>
             </span>}

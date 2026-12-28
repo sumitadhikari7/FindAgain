@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Library, originalUrl } from './Library.jsx';
 import { PdfReader } from './PdfReader.jsx';
@@ -7,6 +7,12 @@ import './styles.css';
 const examples = [
   { query: 'left join', mode: 'keyword' },
   { query: 'how do i keep all rows from the first table?', mode: 'semantic' },
+];
+
+const demoExamples = [
+  { query: 'Compressor X7 filter inspection', mode: 'keyword' },
+  { query: 'Where do I return borrowed gear?', mode: 'semantic' },
+  { query: 'When does the maintenance hall close on Saturdays?', mode: 'answer' },
 ];
 
 const modes = {
@@ -47,6 +53,17 @@ function AnswerPoint({ point }) {
 }
 
 function App() {
+  const [readOnly, setReadOnly] = useState(null);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch('/api/config', { signal: controller.signal })
+      .then((response) => response.ok ? response.json() : null)
+      .then((config) => { if (config) setReadOnly(config.read_only); })
+      .catch(() => {});
+    return () => controller.abort();
+  }, []);
+
   const [query, setQuery] = useState('');
   const [mode, setMode] = useState('keyword');
   const [pending, setPending] = useState(false);
@@ -138,7 +155,7 @@ function App() {
 
           <div className="examples">
             <span>Try an example</span>
-            {examples.map((example) => (
+            {(readOnly ? demoExamples : examples).map((example) => (
               <button type="button" key={example.mode} disabled={pending} onClick={() => tryExample(example)}>
                 {example.query}
               </button>
@@ -151,7 +168,7 @@ function App() {
             {answer && !answer.text && <p role="status">I couldn’t produce a supported answer from your files.</p>}
             {answer?.text && (
               <div className="answer-card">
-                <h2 role="status">{answer.extractive ? 'Relevant excerpts from your files' : 'Answer from your files'}</h2>
+                <h2 role="status">{answer.extractive ? 'Relevant excerpts from your files' : 'Generated answer · check the citations'}</h2>
                 <p className="answer-text">{answer.text}
                   <AnswerReferences references={answer.source_refs?.[0]} sources={answer.sources} onOpenPdf={openPdf} />
                 </p>
@@ -208,7 +225,7 @@ function App() {
               </>
             )}
           </section>
-          <Library onOpenPdf={openPdf} onFileChanged={(id, file) => {
+          <Library readOnly={readOnly} onOpenPdf={openPdf} onFileChanged={(id, file) => {
             setResults(null);
             setAnswer(null);
             setPdf((current) => current?.id === id ? (file ? { ...current, name: file.name } : null) : current);
