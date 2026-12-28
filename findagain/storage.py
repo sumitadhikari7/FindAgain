@@ -59,6 +59,12 @@ def initialize_database(connection: sqlite3.Connection) -> None:
                 PRIMARY KEY (entry_id, cache_key)
             )
         """)
+        connection.execute("""
+            CREATE TABLE IF NOT EXISTS file_fingerprints (
+                file_id INTEGER PRIMARY KEY REFERENCES files(id) ON DELETE CASCADE,
+                digest TEXT NOT NULL
+            )
+        """)
         # Databases from step 1 already contain text. Index those rows once.
         if connection.execute("PRAGMA user_version").fetchone()[0] == 0:
             connection.execute("INSERT INTO text_search(text_search) VALUES ('rebuild')")
@@ -70,6 +76,8 @@ def save_file(
     path: Path,
     kind: str,
     entries: list[ExtractedText],
+    *,
+    digest: str | None = None,
 ) -> int:
     # Replace the previous extraction in one transaction so re-ingestion cannot leave partial text.
     with connection:
@@ -86,4 +94,12 @@ def save_file(
             "INSERT INTO extracted_text (file_id, page_number, text) VALUES (?, ?, ?)",
             [(file_id, entry.page_number, entry.text) for entry in entries],
         )
+        if digest is None:
+            connection.execute("DELETE FROM file_fingerprints WHERE file_id = ?", (file_id,))
+        else:
+            connection.execute(
+                "INSERT INTO file_fingerprints VALUES (?, ?) "
+                "ON CONFLICT(file_id) DO UPDATE SET digest = excluded.digest",
+                (file_id, digest),
+            )
     return file_id

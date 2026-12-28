@@ -7,9 +7,9 @@ from textwrap import shorten
 
 import pymupdf
 
-from .extraction import extract_file
+from .ingestion import ingest_local
 from .search import keyword_search
-from .storage import DEFAULT_DATABASE, initialize_database, save_file
+from .storage import DEFAULT_DATABASE, initialize_database
 
 
 def run_search(arguments: list[str]) -> int:
@@ -67,6 +67,7 @@ def main() -> int:
     )
     parser.add_argument("files", metavar="FILE", nargs="+", type=Path)
     parser.add_argument("--database", type=Path, default=DEFAULT_DATABASE)
+    parser.add_argument("--force", action="store_true", help="Re-extract even if the file is unchanged.")
     args = parser.parse_args()
 
     exit_code = 0
@@ -77,8 +78,11 @@ def main() -> int:
             for file in args.files:
                 try:
                     path = file.expanduser().resolve(strict=True)
-                    kind, entries = extract_file(path)
-                    save_file(connection, path, kind, entries)
+                    result = ingest_local(connection, path, force=args.force)
+                    if result is None:
+                        print(f"{path.name} (unchanged)")
+                        continue
+                    kind, entries = result
                 except (OSError, ValueError, pymupdf.FileDataError, pymupdf.FileNotFoundError) as error:
                     print(f"{file}: {error}", file=sys.stderr)
                     exit_code = 1
