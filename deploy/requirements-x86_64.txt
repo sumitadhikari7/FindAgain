@@ -36,18 +36,23 @@ h11==0.16.0
     #   uvicorn
 hf-xet==1.8.2
     # via huggingface-hub
-httpcore2==2.3.0
-    # via httpx2
-httpx2==2.3.0
-    # via huggingface-hub
+httpcore2==2.18.3
+    # via
+    #   -r deploy/requirements.in
+    #   httpx2
+httpx2==2.18.3
+    # via
+    #   -r deploy/requirements.in
+    #   huggingface-hub
 huggingface-hub==2.8.0
     # via
     #   kernels
     #   sentence-transformers
     #   tokenizers
     #   transformers
-idna==3.4
+idna==3.22
     # via
+    #   -r deploy/requirements.in
     #   anyio
     #   httpx2
 jinja2==3.1.6
@@ -153,6 +158,7 @@ typing-extensions==4.16.0
     # via
     #   anyio
     #   fastapi
+    #   httpx2
     #   huggingface-hub
     #   opentelemetry-api
     #   pydantic
