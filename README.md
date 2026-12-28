@@ -1,6 +1,32 @@
 # FindAgain
 
-FindAgain is a personal file search project built in stages. The browser interface will use React with a FastAPI backend.
+FindAgain searches personal PDFs, screenshots, text files, and Markdown notes. Its React interface and Python FastAPI backend run locally. Search by keyword, meaning, or both, or ask for an answer with links to source passages. There is also a separate read-only demo with synthetic files.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    CLI[Python CLI] --> Extract
+    React[React browser UI] --> API[FastAPI]
+    API --> Extract[PyMuPDF and Tesseract extraction]
+    Extract --> Catalog[(SQLite catalog)]
+    Catalog --> Keyword[FTS5 and BM25]
+    Catalog --> Semantic[MiniLM and cosine similarity]
+    Keyword --> Hybrid[RRF and cross-encoder reranking]
+    Semantic --> Hybrid
+    Keyword --> API
+    Semantic --> API
+    Hybrid --> Evidence[Evidence selection]
+    Hybrid --> API
+    Evidence --> Qwen[Local Ollama and Qwen]
+    Evidence --> Sources[Source excerpts]
+    Qwen --> Verify[Claim, number, and NLI checks]
+    Verify --> API
+    Sources --> API
+    API --> Reader[Source-linked PDF reader]
+```
+
+The `files` table stores source paths, names, and types. `extracted_text` stores the searchable text for each PDF page or standalone document. Triggers keep the `text_search` FTS5 index in sync. `file_fingerprints` records CLI file content digests, and `passage_embeddings` stores chunk text and versioned vector blobs. Replacing indexed text or deleting an uploaded file removes obsolete vectors through SQLite foreign keys.
 
 ## Step 1 · Extract text and store it in SQLite
 
@@ -25,7 +51,7 @@ The command prints a short preview for each file or PDF page and stores the full
 
 The [`extraction.py`](findagain/extraction.py) module reads notes directly and uses PyMuPDF to pull selectable text from PDFs. For screenshots and scanned PDF pages that have images but no selectable text, it calls Tesseract. OCR stands for *optical character recognition*. It turns letters shown as pixels into text. Compare a screenshot with its preview to see which words OCR gets right and where it struggles. [PyMuPDF text extraction guide](https://pymupdf.readthedocs.io/en/latest/recipes-text.html)
 
-The [`storage.py`](findagain/storage.py) module writes one `files` row per source path and one `extracted_text` row per PDF page, screenshot, or note. PDF pages are numbered from 1. Screenshots and notes have a SQL `NULL` page number. Run the command again on a changed file to replace its stored text.
+The [`storage.py`](findagain/storage.py) module writes one `files` row per source path and one `extracted_text` row per PDF page, screenshot, or note. PDF pages are numbered from 1. Screenshots and notes have a SQL `NULL` page number. Run the command again to check a local file for changes. Files with matching content digests skip extraction. Use `--force` to refresh text after changing OCR settings or extractor versions.
 
 If you have the SQLite command-line tool, use this query to inspect the stored file names, page numbers, and text.
 
@@ -70,7 +96,7 @@ The first semantic search downloads the pretrained `all-MiniLM-L6-v2` model into
 
 In [`semantic.py`](findagain/semantic.py), the model turns your question and each passage into an **embedding**, a vector of 384 numbers. Long notes or pages are split into overlapping passages so the model can read beyond the beginning. The code compares each passage with the question using **cosine similarity**, then keeps the highest-scoring passage for each note, screenshot, or PDF page. [Sentence Transformers similarity guide](https://www.sbert.net/docs/sentence_transformer/usage/semantic_textual_similarity.html)
 
-Try adding an unrelated note alongside your SQL note and compare their scores. A similarity score measures how close two vectors are. With a small collection, this version can return weak matches alongside stronger ones, and it recomputes embeddings on every search.
+Try adding an unrelated note alongside your SQL note and compare their scores. A similarity score measures how close two vectors are. FindAgain encodes the query on each search, persists passage vectors in SQLite, and reuses them across restarts. It builds missing vectors lazily. To precompute them from a separate terminal, run `python -m findagain warm-index` with the same database. The command reports progress in batches. Upload extraction remains synchronous and the browser shows an indexing status during the upload.
 
 ## Step 4 · Search in the browser
 
@@ -136,10 +162,50 @@ This is **retrieval-augmented generation (RAG)**. FindAgain identifies relevant 
 
 Source verification is conservative and can reject a correct answer when the evidence is incomplete, ambiguous, or poorly extracted. When suitable evidence is available, FindAgain displays labeled source excerpts so you can read them directly. Verification checks support in the files, which may themselves contain mistakes.
 
-## What comes next
+## Models
 
-Evaluate against a CSV of about 50 queries and deploy a demo with nonsensitive files.
+| Stage | Model or method |
+|---|---|
+| OCR | Tesseract with English language data |
+| Keyword retrieval | SQLite FTS5 with BM25 |
+| Semantic retrieval | `sentence-transformers/all-MiniLM-L6-v2`, 384-dimensional normalized vectors |
+| Hybrid ranking | Reciprocal rank fusion followed by `cross-encoder/ms-marco-MiniLM-L6-v2` |
+| Answer generation | `qwen2.5:0.5b` by default, or `qwen2.5:1.5b`, served by Ollama |
+| Evidence checks | Citation and numeric checks plus `cross-encoder/nli-MiniLM2-L6-H768` for paraphrases |
 
-## Private deployment
+## Benchmark results
 
-See the [deployment guide](docs/deployment.md) for serving the production build, persistent storage, and access controls.
+The retrieval benchmark has 112 labeled synthetic queries, with 28 for tuning and 84 for final evaluation. The table shows the 79 answerable final queries for retrieval quality. Latencies cover all 84 final queries on a CPU-only Intel Core i5-1135G7 system.
+
+| Method | Recall@1 | Recall@5 | Recall@10 | MRR@10 | nDCG@10 | Precision@5 | p50 / p95 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| BM25 | .190 | .190 | .190 | .190 | .190 | .038 | 0.13 / 0.19 ms |
+| Semantic | .924 | 1.000 | 1.000 | .973 | .979 | .210 | 11.07 / 14.02 ms |
+| Hybrid RRF | .886 | 1.000 | 1.000 | .944 | .957 | .210 | 10.94 / 13.16 ms |
+| Hybrid + reranker | .861 | .873 | .873 | .886 | .876 | .182 | 109.49 / 129.49 ms |
+
+In this fixture, reranking trades away recall. The production reranker filters passages using an absolute and relative relevance cutoff. Semantic retrieval had the strongest first-result quality and returned a result for all five unsupported queries, which is why answer evidence checks matter separately from search ranking.
+
+Generating and indexing the six example files took 0.54 s. Loading the encoder and building the initial vector index took another 0.54 s. A separate 15-trial comparison found median search time of 135.30 ms with a cache miss and write, and 11.30 ms with cached vectors. Model loading was excluded from those two timings.
+
+| RAG metric | Qwen 0.5B | Qwen 1.5B |
+|---|---:|---:|
+| Complete correct answers | 5/7 | 5/7 |
+| Correct abstentions | 3/3 | 3/3 |
+| Displayed claims supported by their citations | 9/9 | 6/6 |
+| Numerically accurate displayed claims | 9/9 | 6/6 |
+| Generation p50 / p95 | 6.20 / 13.44 s | 11.81 / 26.02 s |
+| Sampled peak Ollama RSS | 1,062.8 MiB | 1,732.1 MiB |
+
+Both models missed an answerable multi-page question and gave a partial answer to a multi-document question. The independent verifier accepted 0/11 unsupported claims and rejected 1/9 supported claims. These are small-sample observations. See [the evaluation guide](evaluation/README.md) for definitions, commands, raw results, and the manual answer review.
+
+## Privacy and deployment
+
+Private mode uses a single library on the host. Access it from loopback, through SSH, or behind an authenticated gateway. The public demo uses a separate read-only catalog generated from synthetic documents and blocks upload and management requests. Once the local models are cached, extraction, search, and answer generation can run offline. See [the deployment guide](docs/deployment.md) for production builds, temporary and persistent storage, gateway settings, and CPU and RAM measurements.
+
+## Known limitations
+
+- The private API is for one trusted workspace. Shared hosting with uploaded files requires user-specific authorization, quotas, and parser isolation.
+- Supported formats are PDF, PNG, JPEG, UTF-8 text, and Markdown. OCR accuracy depends on the source image and the installed language data. PDF underlines require locatable text on the rendered page.
+- Semantic search scores the indexed vectors in memory. The catalog size and available RAM bound practical performance. Broad document scans also use an in-process cache for contextual PDF passages.
+- Generated answers can omit relevant material or be wrong. Open the citations to verify them. The evaluation corpus is small and synthetic, and public-host load has yet to be measured.
