@@ -1,0 +1,24 @@
+{
+  "harbor-handbook.pdf": [
+    "Harbor Workshop Access\nThe maintenance hall closes at 13:15 UTC on Saturdays. A blue badge is required for the east entrance. Visitors sign in at the reception desk.",
+    "Equipment Maintenance\nCompressor X7 requires a filter inspection every 28 days. The inspection log is stored in cabinet M4. Spare filters are stocked in bay Cedar.",
+    "Workshop Safety\nThe secondary assembly point is the North Courtyard. The monthly evacuation drill occurs on the first Tuesday."
+  ],
+  "river-project.pdf": [
+    "River Project Milestones\nThe field survey starts on 2031-05-12. The draft is due on 2031-06-03. The project uses the Quartz coordinate grid.",
+    "River Project Measurements\nSampling station Alder is 18 metres upstream of the footbridge. Each water sample must contain 250 millilitres. The instrument calibration interval is 14 days.",
+    "River Project Delivery\nThe final report goes to the Archive Group. A backup copy is stored in folder Indigo."
+  ],
+  "records-policy.txt": [
+    "Printed incident reports are kept for 19 days before shredding. Digital incident reports are kept for 73 days before deletion. The records custodian is the Documentation Team."
+  ],
+  "lab-notes.md": [
+    "The Silver Lab meeting normally starts at 09:40 UTC on Wednesdays. Prototype Orion uses a copper mounting bracket. The backup instrument is tagged Delta 42."
+  ],
+  "transit-poster.png": [
+    "SHUTTLE NOTICE\nThe evening shuttle departs from Gate Seven.\nThe last departure is at 21:10 UTC.\nThe temporary route is called Mango Loop."
+  ],
+  "inventory-poster.png": [
+    "INVENTORY NOTICE\nReturn loan equipment to Locker Birch.\nThe checkout period is 11 days.\nUse the Orange Register for extensions."
+  ]
+}
