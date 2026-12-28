@@ -65,7 +65,8 @@ function App() {
   }, []);
 
   const [query, setQuery] = useState('');
-  const [mode, setMode] = useState('keyword');
+  const [selectedMode, setMode] = useState(null);
+  const mode = selectedMode ?? (readOnly ? 'semantic' : 'keyword');
   const [pending, setPending] = useState(false);
   const [results, setResults] = useState(null);
   const [answer, setAnswer] = useState(null);

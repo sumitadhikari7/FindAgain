@@ -251,10 +251,12 @@ def search(
     request: Request,
     response: Response,
     q: Annotated[str, Query(min_length=1, max_length=500)],
-    mode: Literal["keyword", "semantic", "hybrid"] = "keyword",
+    mode: Literal["keyword", "semantic", "hybrid"] | None = None,
 ) -> list[SearchHit]:
     if not any(character.isalnum() for character in q):
         raise HTTPException(status_code=422, detail="Enter at least one search word.")
+    if mode is None:
+        mode = "semantic" if getattr(request.app.state, "read_only", False) else "keyword"
 
     try:
         with closing(open_catalog(request)) as connection:
