@@ -1,0 +1,112 @@
+{"id": "q01-1", "split": "test", "category": "keyword", "query": "maintenance hall closes", "relevant": [["harbor-handbook.pdf", 1]], "facts": ["13:15"]}
+{"id": "q01-2", "split": "test", "category": "natural", "query": "When does the maintenance hall close on Saturdays?", "relevant": [["harbor-handbook.pdf", 1]], "facts": ["13:15"]}
+{"id": "q01-3", "split": "test", "category": "paraphrase", "query": "What is the weekend closing time for the repair building?", "relevant": [["harbor-handbook.pdf", 1]], "facts": ["13:15"]}
+{"id": "q01-4", "split": "test", "category": "numerical-or-specific", "query": "At what UTC time is Saturday hall access over?", "relevant": [["harbor-handbook.pdf", 1]], "facts": ["13:15"]}
+{"id": "q01-5", "split": "test", "category": "natural", "query": "What time do staff have to leave the maintenance hall on Saturdays?", "relevant": [["harbor-handbook.pdf", 1]], "facts": ["13:15"]}
+{"id": "q02-1", "split": "tune", "category": "keyword", "query": "blue badge east entrance", "relevant": [["harbor-handbook.pdf", 1]], "facts": ["blue badge"]}
+{"id": "q02-2", "split": "tune", "category": "natural", "query": "Which badge gets me through the east entrance?", "relevant": [["harbor-handbook.pdf", 1]], "facts": ["blue badge"]}
+{"id": "q02-3", "split": "tune", "category": "paraphrase", "query": "What credential do I need to enter from the east?", "relevant": [["harbor-handbook.pdf", 1]], "facts": ["blue badge"]}
+{"id": "q02-4", "split": "tune", "category": "numerical-or-specific", "query": "What color is the pass for the eastern entrance?", "relevant": [["harbor-handbook.pdf", 1]], "facts": ["blue badge"]}
+{"id": "q02-5", "split": "tune", "category": "natural", "query": "What must I bring to use the east entrance?", "relevant": [["harbor-handbook.pdf", 1]], "facts": ["blue badge"]}
+{"id": "q03-1", "split": "test", "category": "keyword", "query": "Compressor X7 filter inspection", "relevant": [["harbor-handbook.pdf", 2]], "facts": ["28 days"]}
+{"id": "q03-2", "split": "test", "category": "natural", "query": "How often is the Compressor X7 filter inspected?", "relevant": [["harbor-handbook.pdf", 2]], "facts": ["28 days"]}
+{"id": "q03-3", "split": "test", "category": "paraphrase", "query": "What is the interval between X7 filter checks?", "relevant": [["harbor-handbook.pdf", 2]], "facts": ["28 days"]}
+{"id": "q03-4", "split": "test", "category": "numerical", "query": "How many days are allowed between compressor filter inspections?", "relevant": [["harbor-handbook.pdf", 2]], "facts": ["28 days"]}
+{"id": "q03-5", "split": "test", "category": "natural", "query": "When should the X7 filter be checked again after an inspection?", "relevant": [["harbor-handbook.pdf", 2]], "facts": ["28 days"]}
+{"id": "q04-1", "split": "test", "category": "keyword", "query": "inspection log cabinet", "relevant": [["harbor-handbook.pdf", 2]], "facts": ["M4"]}
+{"id": "q04-2", "split": "test", "category": "natural", "query": "Where is the compressor inspection log?", "relevant": [["harbor-handbook.pdf", 2]], "facts": ["M4"]}
+{"id": "q04-3", "split": "test", "category": "paraphrase", "query": "Which cupboard holds the record of equipment checks?", "relevant": [["harbor-handbook.pdf", 2]], "facts": ["M4"]}
+{"id": "q04-4", "split": "test", "category": "numerical-or-specific", "query": "What is the cabinet identifier for the inspection log?", "relevant": [["harbor-handbook.pdf", 2]], "facts": ["M4"]}
+{"id": "q04-5", "split": "test", "category": "natural", "query": "Where would I look up prior filter inspections?", "relevant": [["harbor-handbook.pdf", 2]], "facts": ["M4"]}
+{"id": "q05-1", "split": "test", "category": "keyword", "query": "secondary assembly point", "relevant": [["harbor-handbook.pdf", 3]], "facts": ["North Courtyard"]}
+{"id": "q05-2", "split": "test", "category": "natural", "query": "Where is the secondary assembly point?", "relevant": [["harbor-handbook.pdf", 3]], "facts": ["North Courtyard"]}
+{"id": "q05-3", "split": "test", "category": "paraphrase", "query": "Where do we gather if the main muster site cannot be used?", "relevant": [["harbor-handbook.pdf", 3]], "facts": ["North Courtyard"]}
+{"id": "q05-4", "split": "test", "category": "numerical-or-specific", "query": "Name the alternate gathering place in the workshop safety instructions.", "relevant": [["harbor-handbook.pdf", 3]], "facts": ["North Courtyard"]}
+{"id": "q05-5", "split": "test", "category": "natural", "query": "What location is designated as the backup assembly site?", "relevant": [["harbor-handbook.pdf", 3]], "facts": ["North Courtyard"]}
+{"id": "q06-1", "split": "test", "category": "keyword", "query": "monthly evacuation drill", "relevant": [["harbor-handbook.pdf", 3]], "facts": ["first Tuesday"]}
+{"id": "q06-2", "split": "test", "category": "natural", "query": "When is the monthly evacuation drill?", "relevant": [["harbor-handbook.pdf", 3]], "facts": ["first Tuesday"]}
+{"id": "q06-3", "split": "test", "category": "paraphrase", "query": "Which weekday starts the schedule for the recurring safety practice?", "relevant": [["harbor-handbook.pdf", 3]], "facts": ["first Tuesday"]}
+{"id": "q06-4", "split": "test", "category": "date", "query": "Which Tuesday of the month is designated for the drill?", "relevant": [["harbor-handbook.pdf", 3]], "facts": ["first Tuesday"]}
+{"id": "q06-5", "split": "test", "category": "natural", "query": "On what day does the regular evacuation practice take place?", "relevant": [["harbor-handbook.pdf", 3]], "facts": ["first Tuesday"]}
+{"id": "q07-1", "split": "test", "category": "keyword", "query": "field survey starts", "relevant": [["river-project.pdf", 1]], "facts": ["2031-05-12"]}
+{"id": "q07-2", "split": "test", "category": "natural", "query": "When does the River Project field survey start?", "relevant": [["river-project.pdf", 1]], "facts": ["2031-05-12"]}
+{"id": "q07-3", "split": "test", "category": "paraphrase", "query": "On what date does fieldwork get under way?", "relevant": [["river-project.pdf", 1]], "facts": ["2031-05-12"]}
+{"id": "q07-4", "split": "test", "category": "date", "query": "Give the scheduled launch date of the river survey.", "relevant": [["river-project.pdf", 1]], "facts": ["2031-05-12"]}
+{"id": "q07-5", "split": "test", "category": "natural", "query": "When should the survey crew begin collecting field observations?", "relevant": [["river-project.pdf", 1]], "facts": ["2031-05-12"]}
+{"id": "q08-1", "split": "test", "category": "keyword", "query": "draft due", "relevant": [["river-project.pdf", 1]], "facts": ["2031-06-03"]}
+{"id": "q08-2", "split": "test", "category": "natural", "query": "When is the river project draft due?", "relevant": [["river-project.pdf", 1]], "facts": ["2031-06-03"]}
+{"id": "q08-3", "split": "test", "category": "paraphrase", "query": "What is the deadline for the preliminary write-up?", "relevant": [["river-project.pdf", 1]], "facts": ["2031-06-03"]}
+{"id": "q08-4", "split": "test", "category": "date", "query": "Give the date by which the first report draft is due.", "relevant": [["river-project.pdf", 1]], "facts": ["2031-06-03"]}
+{"id": "q08-5", "split": "test", "category": "natural", "query": "When must the team turn in the draft?", "relevant": [["river-project.pdf", 1]], "facts": ["2031-06-03"]}
+{"id": "q09-1", "split": "tune", "category": "keyword", "query": "Alder upstream footbridge", "relevant": [["river-project.pdf", 2]], "facts": ["18 metres"]}
+{"id": "q09-2", "split": "tune", "category": "natural", "query": "How far upstream is station Alder?", "relevant": [["river-project.pdf", 2]], "facts": ["18 metres"]}
+{"id": "q09-3", "split": "tune", "category": "paraphrase", "query": "How much distance separates Alder and the pedestrian crossing?", "relevant": [["river-project.pdf", 2]], "facts": ["18 metres"]}
+{"id": "q09-4", "split": "tune", "category": "numerical", "query": "What is the measured distance from the footbridge to Alder?", "relevant": [["river-project.pdf", 2]], "facts": ["18 metres"]}
+{"id": "q09-5", "split": "tune", "category": "natural", "query": "How far before the footbridge is the Alder sampling point?", "relevant": [["river-project.pdf", 2]], "facts": ["18 metres"]}
+{"id": "q10-1", "split": "test", "category": "keyword", "query": "water sample millilitres", "relevant": [["river-project.pdf", 2]], "facts": ["250 millilitres"]}
+{"id": "q10-2", "split": "test", "category": "natural", "query": "How much water is needed for each sample?", "relevant": [["river-project.pdf", 2]], "facts": ["250 millilitres"]}
+{"id": "q10-3", "split": "test", "category": "paraphrase", "query": "What volume should each specimen bottle hold for the river study?", "relevant": [["river-project.pdf", 2]], "facts": ["250 millilitres"]}
+{"id": "q10-4", "split": "test", "category": "numerical", "query": "How many millilitres belong in a single water sample?", "relevant": [["river-project.pdf", 2]], "facts": ["250 millilitres"]}
+{"id": "q10-5", "split": "test", "category": "natural", "query": "How much liquid does the protocol require per collection?", "relevant": [["river-project.pdf", 2]], "facts": ["250 millilitres"]}
+{"id": "q11-1", "split": "test", "category": "keyword", "query": "instrument calibration interval", "relevant": [["river-project.pdf", 2]], "facts": ["14 days"]}
+{"id": "q11-2", "split": "test", "category": "natural", "query": "How often are the river project instruments calibrated?", "relevant": [["river-project.pdf", 2]], "facts": ["14 days"]}
+{"id": "q11-3", "split": "test", "category": "paraphrase", "query": "How long can the instruments go between recalibrations?", "relevant": [["river-project.pdf", 2]], "facts": ["14 days"]}
+{"id": "q11-4", "split": "test", "category": "numerical", "query": "What is the number of days in one calibration cycle?", "relevant": [["river-project.pdf", 2]], "facts": ["14 days"]}
+{"id": "q11-5", "split": "test", "category": "natural", "query": "When is the next calibration due after the previous one?", "relevant": [["river-project.pdf", 2]], "facts": ["14 days"]}
+{"id": "q12-1", "split": "tune", "category": "keyword", "query": "final report Archive Group", "relevant": [["river-project.pdf", 3]], "facts": ["Archive Group"]}
+{"id": "q12-2", "split": "tune", "category": "natural", "query": "Who gets the final River Project report?", "relevant": [["river-project.pdf", 3]], "facts": ["Archive Group"]}
+{"id": "q12-3", "split": "tune", "category": "paraphrase", "query": "Which team is the recipient of the completed report?", "relevant": [["river-project.pdf", 3]], "facts": ["Archive Group"]}
+{"id": "q12-4", "split": "tune", "category": "numerical-or-specific", "query": "Where does the final deliverable go?", "relevant": [["river-project.pdf", 3]], "facts": ["Archive Group"]}
+{"id": "q12-5", "split": "tune", "category": "natural", "query": "To whom should the finished document be sent?", "relevant": [["river-project.pdf", 3]], "facts": ["Archive Group"]}
+{"id": "q13-1", "split": "test", "category": "keyword", "query": "backup copy folder", "relevant": [["river-project.pdf", 3]], "facts": ["Indigo"]}
+{"id": "q13-2", "split": "test", "category": "natural", "query": "What folder stores the backup report?", "relevant": [["river-project.pdf", 3]], "facts": ["Indigo"]}
+{"id": "q13-3", "split": "test", "category": "paraphrase", "query": "Where can I find the duplicate of the final river report?", "relevant": [["river-project.pdf", 3]], "facts": ["Indigo"]}
+{"id": "q13-4", "split": "test", "category": "numerical-or-specific", "query": "Name the directory reserved for the backup delivery.", "relevant": [["river-project.pdf", 3]], "facts": ["Indigo"]}
+{"id": "q13-5", "split": "test", "category": "natural", "query": "Which folder holds the backup copy?", "relevant": [["river-project.pdf", 3]], "facts": ["Indigo"]}
+{"id": "q14-1", "split": "test", "category": "keyword", "query": "printed incident reports shredding", "relevant": [["records-policy.txt", null]], "facts": ["19 days"]}
+{"id": "q14-2", "split": "test", "category": "natural", "query": "How long are printed incident reports retained?", "relevant": [["records-policy.txt", null]], "facts": ["19 days"]}
+{"id": "q14-3", "split": "test", "category": "paraphrase", "query": "When are paper incident records destroyed?", "relevant": [["records-policy.txt", null]], "facts": ["19 days"]}
+{"id": "q14-4", "split": "test", "category": "numerical", "query": "How many days are there before hard-copy reports are shredded?", "relevant": [["records-policy.txt", null]], "facts": ["19 days"]}
+{"id": "q14-5", "split": "test", "category": "natural", "query": "What is the retention window for printed copies?", "relevant": [["records-policy.txt", null]], "facts": ["19 days"]}
+{"id": "q15-1", "split": "test", "category": "keyword", "query": "digital incident reports deletion", "relevant": [["records-policy.txt", null]], "facts": ["73 days"]}
+{"id": "q15-2", "split": "test", "category": "natural", "query": "When are digital incident reports deleted?", "relevant": [["records-policy.txt", null]], "facts": ["73 days"]}
+{"id": "q15-3", "split": "test", "category": "paraphrase", "query": "How long does the electronic copy of a report survive?", "relevant": [["records-policy.txt", null]], "facts": ["73 days"]}
+{"id": "q15-4", "split": "test", "category": "numerical", "query": "How many days are digital records retained?", "relevant": [["records-policy.txt", null]], "facts": ["73 days"]}
+{"id": "q15-5", "split": "test", "category": "natural", "query": "What is the retention period before an electronic incident report is removed?", "relevant": [["records-policy.txt", null]], "facts": ["73 days"]}
+{"id": "q16-1", "split": "test", "category": "keyword", "query": "Silver Lab meeting", "relevant": [["lab-notes.md", null]], "facts": ["09:40"]}
+{"id": "q16-2", "split": "test", "category": "natural", "query": "When does the Silver Lab meeting start?", "relevant": [["lab-notes.md", null]], "facts": ["09:40"]}
+{"id": "q16-3", "split": "test", "category": "paraphrase", "query": "What time should I join the standing Wednesday lab meeting?", "relevant": [["lab-notes.md", null]], "facts": ["09:40"]}
+{"id": "q16-4", "split": "test", "category": "numerical-or-specific", "query": "What UTC time is listed for the lab meeting?", "relevant": [["lab-notes.md", null]], "facts": ["09:40"]}
+{"id": "q16-5", "split": "test", "category": "natural", "query": "When is the regular Silver Lab gathering?", "relevant": [["lab-notes.md", null]], "facts": ["09:40"]}
+{"id": "q17-1", "split": "tune", "category": "keyword", "query": "Orion copper bracket", "relevant": [["lab-notes.md", null]], "facts": ["copper"]}
+{"id": "q17-2", "split": "tune", "category": "natural", "query": "What material is the Orion mounting bracket?", "relevant": [["lab-notes.md", null]], "facts": ["copper"]}
+{"id": "q17-3", "split": "tune", "category": "paraphrase", "query": "What metal holds the prototype in place?", "relevant": [["lab-notes.md", null]], "facts": ["copper"]}
+{"id": "q17-4", "split": "tune", "category": "numerical-or-specific", "query": "Which bracket material does the Orion build call for?", "relevant": [["lab-notes.md", null]], "facts": ["copper"]}
+{"id": "q17-5", "split": "tune", "category": "natural", "query": "What is the mounting piece made from on prototype Orion?", "relevant": [["lab-notes.md", null]], "facts": ["copper"]}
+{"id": "q18-1", "split": "tune", "category": "keyword", "query": "evening shuttle departs", "relevant": [["transit-poster.png", null]], "facts": ["Gate Seven"]}
+{"id": "q18-2", "split": "tune", "category": "ocr", "query": "Where does the evening shuttle leave from?", "relevant": [["transit-poster.png", null]], "facts": ["Gate Seven"]}
+{"id": "q18-3", "split": "tune", "category": "ocr", "query": "Which gate is the pickup point on the shuttle notice?", "relevant": [["transit-poster.png", null]], "facts": ["Gate Seven"]}
+{"id": "q18-4", "split": "tune", "category": "ocr", "query": "Where should passengers board the evening service?", "relevant": [["transit-poster.png", null]], "facts": ["Gate Seven"]}
+{"id": "q18-5", "split": "tune", "category": "ocr", "query": "What gate is listed for the evening departure?", "relevant": [["transit-poster.png", null]], "facts": ["Gate Seven"]}
+{"id": "q19-1", "split": "test", "category": "keyword", "query": "last departure", "relevant": [["transit-poster.png", null]], "facts": ["21:10"]}
+{"id": "q19-2", "split": "test", "category": "ocr", "query": "At what time is the last shuttle?", "relevant": [["transit-poster.png", null]], "facts": ["21:10"]}
+{"id": "q19-3", "split": "test", "category": "ocr", "query": "When does the final bus leave tonight?", "relevant": [["transit-poster.png", null]], "facts": ["21:10"]}
+{"id": "q19-4", "split": "test", "category": "ocr", "query": "Give the last departure time in UTC.", "relevant": [["transit-poster.png", null]], "facts": ["21:10"]}
+{"id": "q19-5", "split": "test", "category": "ocr", "query": "What is the final scheduled service time on the poster?", "relevant": [["transit-poster.png", null]], "facts": ["21:10"]}
+{"id": "q20-1", "split": "test", "category": "keyword", "query": "return loan equipment", "relevant": [["inventory-poster.png", null]], "facts": ["Locker Birch"]}
+{"id": "q20-2", "split": "test", "category": "ocr", "query": "Where do I return borrowed gear?", "relevant": [["inventory-poster.png", null]], "facts": ["Locker Birch"]}
+{"id": "q20-3", "split": "test", "category": "ocr", "query": "Which locker should receive checked-out equipment?", "relevant": [["inventory-poster.png", null]], "facts": ["Locker Birch"]}
+{"id": "q20-4", "split": "test", "category": "ocr", "query": "Where do loaned items go when I bring them back?", "relevant": [["inventory-poster.png", null]], "facts": ["Locker Birch"]}
+{"id": "q20-5", "split": "test", "category": "ocr", "query": "What location is named for equipment returns?", "relevant": [["inventory-poster.png", null]], "facts": ["Locker Birch"]}
+{"id": "x01", "split": "test", "category": "multi-page", "query": "When does Saturday hall access end and where is the alternate assembly point?", "relevant": [["harbor-handbook.pdf", 1], ["harbor-handbook.pdf", 3]], "facts": ["13:15", "North Courtyard"]}
+{"id": "x02", "split": "test", "category": "multi-page", "query": "When is the river draft due and what volume is required per sample?", "relevant": [["river-project.pdf", 1], ["river-project.pdf", 2]], "facts": ["2031-06-03", "250 millilitres"]}
+{"id": "x03", "split": "test", "category": "multi-document", "query": "How long are printed incident reports kept and how long can equipment be checked out?", "relevant": [["records-policy.txt", null], ["inventory-poster.png", null]], "facts": ["19 days", "11 days"]}
+{"id": "x04", "split": "test", "category": "multi-document", "query": "Compare the final shuttle departure time with the Wednesday Silver Lab start time.", "relevant": [["transit-poster.png", null], ["lab-notes.md", null]], "facts": ["21:10", "09:40"]}
+{"id": "x05", "split": "test", "category": "ambiguous", "query": "What time does it start?", "relevant": [], "facts": []}
+{"id": "x06", "split": "tune", "category": "ambiguous", "query": "Where do I put it?", "relevant": [], "facts": []}
+{"id": "x07", "split": "test", "category": "unanswerable", "query": "What time does the maintenance hall close on Friday?", "relevant": [], "facts": []}
+{"id": "x08", "split": "test", "category": "unanswerable", "query": "What is the Compressor X9 filter inspection interval?", "relevant": [], "facts": []}
+{"id": "x09", "split": "test", "category": "unanswerable", "query": "How many passengers can the evening shuttle carry?", "relevant": [], "facts": []}
+{"id": "x10", "split": "tune", "category": "unanswerable", "query": "What is the river survey budget?", "relevant": [], "facts": []}
+{"id": "x11", "split": "test", "category": "irrelevant", "query": "Who wrote Pride and Prejudice?", "relevant": [], "facts": []}
+{"id": "x12", "split": "tune", "category": "irrelevant", "query": "Explain the orbit of the planet Neptune.", "relevant": [], "facts": []}
