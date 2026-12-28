@@ -41,3 +41,31 @@ Open `http://127.0.0.1:8000` on your workstation. A private HTTPS gateway is ano
 ## Smoke test
 
 Check the home page and `/openapi.json`, then upload a nonsensitive PDF and screenshot. Verify exact and paraphrased searches, a PDF citation underline, rename and removal, and a narrow browser viewport. With Ollama running, try Answer mode and check the result against the cited text.
+
+## Run the public demo on a separate host
+
+Build the frontend and prepare the same OCR and local model dependencies as for private use. For a public deployment, use a dedicated Linux VM or service account with access only to the application, built frontend, model files, and a writable temporary directory. Keep the private workspace, documents, databases, backups, and uploads outside that environment.
+
+```bash
+npm --prefix frontend ci
+npm --prefix frontend run build
+
+HF_HUB_OFFLINE=1 FINDAGAIN_ANSWER_MODEL=qwen2.5:0.5b \
+python -m uvicorn demo.server:app --host 127.0.0.1 --port 8000 --workers 1 --no-access-log
+```
+
+The demo regenerates the six synthetic documents on startup, precomputes their passage embeddings, and opens the resulting SQLite catalog read-only for requests. It uses its own temporary path and cleans it up on normal shutdown. The browser exposes search, Answer mode, and the sample documents. Uploads, renames, and deletion are blocked in the service, and the API rejects access to document IDs outside the fixture.
+
+The demo has a server-wide budget of 90 API calls per minute and four answer calls per minute. It admits one search, answer, or page render at a time. Answer bodies can be up to 4 KiB and must arrive within five seconds. Use a single application worker to keep these limits and model usage consistent. At the HTTPS gateway, enforce per-client rates, connection limits, request-size limits, and a read timeout sized for slow inference. Forward to `127.0.0.1:8000` with `Host: 127.0.0.1`. Expose only the HTTPS gateway. Keep both Uvicorn and Ollama on loopback.
+
+Suggested demo queries are **Compressor X7 filter inspection**, **Where do I return borrowed gear?**, and **When does the maintenance hall close on Saturdays?** The second query searches a PNG notice indexed with OCR. The answer to the third query links to an underline in the handbook PDF.
+
+Guest session state lives in the browser. The shared server holds only the fixed corpus and handles queries transiently. Configure the gateway to omit access logs or to redact query strings and bodies. For private hosting, grant access to the trusted operator through SSH or an authenticated gateway. For public user uploads in a future service, add authentication, per-file authorization, separate user-owned storage, quotas, and isolated parser workers. [OWASP file upload controls](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html)
+
+## Sizing and release checks
+
+The benchmark ran on an Intel Core i5-1135G7 with 4 physical cores, 8 logical CPUs, and about 7 GiB of usable RAM. The Python benchmark peaked at 595.4 MiB during retrieval and 805.6 MiB during the combined RAG and verification run. Sampled Ollama peaks were 1,062.8 MiB for Qwen 0.5B and 1,732.1 MiB for Qwen 1.5B. These are process measurements on a six-document corpus. OS, frontend build, temporary files, extraction, and larger catalogs require additional headroom. See [the benchmark methodology](../evaluation/README.md).
+
+A 4-vCPU, 8-GiB Linux VM with local SSD storage is a starting point for the single-worker demo with 0.5B. Measure concurrent traffic, throttling, model reload time, total process and system memory, and proxy timeouts on the actual host. For a private library, give uploads and backups a separate persistent volume and measure indexing on representative documents.
+
+The local audit covered both production entry points, desktop and mobile browser layouts, and the read-only demo boundary. The release target still needs gateway, TLS, and load tests. Audit the npm lockfile and the resolved Python environment in the release build. Keep installer tooling current before resolving dependencies. The measured local environment used pip 26.3.1 and setuptools 84.2.1 after updating two flagged packages and rerunning the advisory scan.
